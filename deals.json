@@ -1,1013 +1,63 @@
 {
- "updatedAt": "2026-11-15T07:55:21.000Z",
+ "updatedAt": "2026-12-01T07:51:54.000Z",
  "season": "winter",
- "nextSunday": "2026-11-22",
+ "nextSunday": "2026-12-06",
  "weeks": [
-  {
-   "label": "Sun 22 Nov",
-   "departure": "2026-11-22",
-   "return": "2026-11-29",
-   "destinations": [
-    {
-     "dest": "Prague",
-     "flag": "🇨🇿",
-     "type": "city",
-     "flight": {
-      "price": 704,
-      "departsLocal": "2026-11-21T23:30:00",
-      "arrivesLocal": "2026-11-22T09:25:00",
-      "durationSec": 39300,
-      "stops": 1,
-      "stopCity": "Athens",
-      "returnDeparts": "2026-11-29T13:55:00",
-      "returnDuration": 13500,
-      "link": "https://kiwi.com/u/qq7f3r"
-     },
-     "hotel": {
-      "name": "Hostel Downtown",
-      "score": 8.5,
-      "stars": 3,
-      "reviews": 2270,
-      "priceUSD": 454,
-      "nights": 8,
-      "link": "https://www.booking.com/hotel/cz/hostel-downtown.html?checkin=2026-11-21&checkout=2026-11-29&group_adults=2&no_rooms=1&selected_currency=USD"
-     },
-     "totalUSD": 1158,
-     "perPersonUSD": 579,
-     "family": {
-      "flight": {
-       "price": 2657,
-       "departsLocal": "2026-11-22T05:55:00",
-       "arrivesLocal": "2026-11-22T10:20:00",
-       "durationSec": 19500,
-       "stops": 1,
-       "stopCity": "Vienna",
-       "returnDeparts": "2026-11-29T13:55:00",
-       "returnDuration": 13500,
-       "link": "https://kiwi.com/u/hcn3ppm"
-      },
-      "hotel": {
-       "name": "Pytloun Bristol Residence Prague",
-       "score": 8.4,
-       "stars": 4,
-       "reviews": 2952,
-       "priceUSD": 2184,
-       "nights": 7,
-       "link": "https://www.booking.com/hotel/cz/residence-dlouha-old-town.html?checkin=2026-11-22&checkout=2026-11-29&group_adults=4&group_children=2&age=8&age=12&no_rooms=2&selected_currency=USD",
-       "rooms": 2
-      },
-      "totalUSD": 4841,
-      "perPersonUSD": 807
-     }
-    },
-    {
-     "dest": "Budapest",
-     "flag": "🇭🇺",
-     "type": "city",
-     "flight": {
-      "price": 460,
-      "departsLocal": "2026-11-21T19:30:00",
-      "arrivesLocal": "2026-11-21T22:05:00",
-      "durationSec": 12900,
-      "stops": 0,
-      "stopCity": null,
-      "returnDeparts": "2026-11-29T05:00:00",
-      "returnDuration": 11700,
-      "link": "https://kiwi.com/u/mxk3pgm"
-     },
-     "hotel": {
-      "name": "Akeah Verdi Budapest",
-      "score": 8.2,
-      "stars": 4,
-      "reviews": 6804,
-      "priceUSD": 898,
-      "nights": 8,
-      "link": "https://www.booking.com/hotel/hu/di-verdi-grand.html?checkin=2026-11-21&checkout=2026-11-29&group_adults=2&no_rooms=1&selected_currency=USD"
-     },
-     "totalUSD": 1358,
-     "perPersonUSD": 679,
-     "family": {
-      "flight": {
-       "price": 1391,
-       "departsLocal": "2026-11-21T19:30:00",
-       "arrivesLocal": "2026-11-21T22:05:00",
-       "durationSec": 12900,
-       "stops": 0,
-       "stopCity": null,
-       "returnDeparts": "2026-11-29T05:00:00",
-       "returnDuration": 11700,
-       "link": "https://kiwi.com/u/c93nzqq"
-      },
-      "hotel": {
-       "name": "CZECH INN Hotel Ferenc",
-       "score": 8.9,
-       "stars": 4,
-       "reviews": 5053,
-       "priceUSD": 2646,
-       "nights": 8,
-       "link": "https://www.booking.com/hotel/hu/achat-premium-budapest.html?checkin=2026-11-21&checkout=2026-11-29&group_adults=4&group_children=2&age=8&age=12&no_rooms=2&selected_currency=USD",
-       "rooms": 2
-      },
-      "totalUSD": 4037,
-      "perPersonUSD": 673
-     }
-    },
-    {
-     "dest": "Tenerife",
-     "flag": "🇪🇸",
-     "type": "beach",
-     "flight": {
-      "price": 847,
-      "departsLocal": "2026-11-21T19:35:00",
-      "arrivesLocal": "2026-11-22T10:05:00",
-      "durationSec": 59400,
-      "stops": 1,
-      "stopCity": "Rome",
-      "returnDeparts": "2026-11-29T09:00:00",
-      "returnDuration": 53700,
-      "link": "https://kiwi.com/u/36jx2j"
-     },
-     "hotel": {
-      "name": "Coral La Quinta Park Suites",
-      "score": 8.8,
-      "stars": 4,
-      "reviews": 590,
-      "priceUSD": 570,
-      "nights": 8,
-      "link": "https://www.booking.com/hotel/es/coral-vistas-la-quinta-apartments.html?checkin=2026-11-21&checkout=2026-11-29&group_adults=2&no_rooms=1&selected_currency=USD"
-     },
-     "totalUSD": 1417,
-     "perPersonUSD": 708,
-     "family": {
-      "flight": {
-       "price": 2722,
-       "departsLocal": "2026-11-22T05:20:00",
-       "arrivesLocal": "2026-11-22T16:10:00",
-       "durationSec": 46200,
-       "stops": 2,
-       "stopCity": "Larnaca",
-       "returnDeparts": "2026-11-29T06:50:00",
-       "returnDuration": 70800,
-       "link": "https://kiwi.com/u/nrtb7u"
-      },
-      "hotel": {
-       "name": "Villa Punta Negra HEATED POOL tenerifesummervillas",
-       "score": 9.3,
-       "stars": 4,
-       "reviews": 52,
-       "priceUSD": 2755,
-       "nights": 7,
-       "link": "https://www.booking.com/hotel/es/villa-punta-negra.html?checkin=2026-11-22&checkout=2026-11-29&group_adults=4&group_children=2&age=8&age=12&no_rooms=2&selected_currency=USD",
-       "rooms": 2
-      },
-      "totalUSD": 5477,
-      "perPersonUSD": 913
-     }
-    },
-    {
-     "dest": "Vienna",
-     "flag": "🇦🇹",
-     "type": "city",
-     "flight": {
-      "price": 695,
-      "departsLocal": "2026-11-22T05:55:00",
-      "arrivesLocal": "2026-11-22T08:40:00",
-      "durationSec": 13500,
-      "stops": 0,
-      "stopCity": null,
-      "returnDeparts": "2026-11-29T23:55:00",
-      "returnDuration": 12300,
-      "link": "https://kiwi.com/u/rywfud"
-     },
-     "hotel": {
-      "name": "The Social Hub Vienna Extended Stay",
-      "score": 8.9,
-      "stars": 4,
-      "reviews": 630,
-      "priceUSD": 797,
-      "nights": 7,
-      "link": "https://www.booking.com/hotel/at/the-social-hub-vienna-extended-stay.html?checkin=2026-11-22&checkout=2026-11-29&group_adults=2&no_rooms=1&selected_currency=USD"
-     },
-     "totalUSD": 1492,
-     "perPersonUSD": 746,
-     "family": {
-      "flight": {
-       "price": 1947,
-       "departsLocal": "2026-11-22T05:55:00",
-       "arrivesLocal": "2026-11-22T08:40:00",
-       "durationSec": 13500,
-       "stops": 0,
-       "stopCity": null,
-       "returnDeparts": "2026-11-29T23:55:00",
-       "returnDuration": 12300,
-       "link": "https://kiwi.com/u/4kkq278"
-      },
-      "hotel": {
-       "name": "Somerset Schönbrunn Vienna",
-       "score": 9.0,
-       "stars": 4,
-       "reviews": 7354,
-       "priceUSD": 1990,
-       "nights": 7,
-       "link": "https://www.booking.com/hotel/at/somerset-schonbrunn-vienna-wien.html?checkin=2026-11-22&checkout=2026-11-29&group_adults=4&group_children=2&age=8&age=12&no_rooms=2&selected_currency=USD",
-       "rooms": 2
-      },
-      "totalUSD": 3937,
-      "perPersonUSD": 656
-     }
-    },
-    {
-     "dest": "Dubai",
-     "flag": "🇦🇪",
-     "type": "city",
-     "flight": {
-      "price": 1537,
-      "departsLocal": "2026-11-21T19:15:00",
-      "arrivesLocal": "2026-11-22T20:15:00",
-      "durationSec": 82800,
-      "stops": 1,
-      "stopCity": "Athens",
-      "returnDeparts": "2026-11-29T23:35:00",
-      "returnDuration": 51600,
-      "link": "https://kiwi.com/u/v25wcf"
-     },
-     "hotel": {
-      "name": "Citymax Hotel Business Bay",
-      "score": 8.2,
-      "stars": 4,
-      "reviews": 5266,
-      "priceUSD": 561,
-      "nights": 8,
-      "link": "https://www.booking.com/hotel/ae/citymax-business-bay.html?checkin=2026-11-21&checkout=2026-11-29&group_adults=2&no_rooms=1&selected_currency=USD"
-     },
-     "totalUSD": 2098,
-     "perPersonUSD": 1049,
-     "family": {
-      "flight": {
-       "price": 5748,
-       "departsLocal": "2026-11-22T07:00:00",
-       "arrivesLocal": "2026-11-22T20:55:00",
-       "durationSec": 42900,
-       "stops": 1,
-       "stopCity": "Tbilisi",
-       "returnDeparts": "2026-11-29T07:40:00",
-       "returnDuration": 28800,
-       "link": "https://kiwi.com/u/p5gmby"
-      },
-      "hotel": {
-       "name": "Barcelo Business Bay Dubai",
-       "score": 8.8,
-       "stars": 4,
-       "reviews": 2946,
-       "priceUSD": 1311,
-       "nights": 7,
-       "link": "https://www.booking.com/hotel/ae/barcelo-business-bay-dubai.html?checkin=2026-11-22&checkout=2026-11-29&group_adults=4&group_children=2&age=8&age=12&no_rooms=2&selected_currency=USD",
-       "rooms": 2
-      },
-      "totalUSD": 7059,
-      "perPersonUSD": 1176
-     }
-    },
-    {
-     "dest": "Bangkok",
-     "flag": "🇹🇭",
-     "type": "exotic",
-     "flight": {
-      "price": 1975,
-      "departsLocal": "2026-11-21T19:15:00",
-      "arrivesLocal": "2026-11-23T07:20:00",
-      "durationSec": 111900,
-      "stops": 2,
-      "stopCity": "Athens",
-      "returnDeparts": "2026-11-29T15:15:00",
-      "returnDuration": 92400,
-      "link": "https://kiwi.com/u/3tgx7w"
-     },
-     "hotel": {
-      "name": "Lily Hotel Bangkok",
-      "score": 8.2,
-      "stars": 3,
-      "reviews": 219,
-      "priceUSD": 310,
-      "nights": 8,
-      "link": "https://www.booking.com/hotel/th/lily-residence-executive-serviced-apartment.html?checkin=2026-11-21&checkout=2026-11-29&group_adults=2&no_rooms=1&selected_currency=USD"
-     },
-     "totalUSD": 2285,
-     "perPersonUSD": 1142,
-     "family": {
-      "flight": {
-       "price": 8077,
-       "departsLocal": "2026-11-21T19:05:00",
-       "arrivesLocal": "2026-11-22T11:35:00",
-       "durationSec": 41400,
-       "stops": 1,
-       "stopCity": "Abu Dhabi",
-       "returnDeparts": "2026-11-29T02:25:00",
-       "returnDuration": 47400,
-       "link": "https://kiwi.com/u/gn92kf"
-      },
-      "hotel": {
-       "name": "TARA Bangkok Riverside",
-       "score": 8.7,
-       "stars": 4,
-       "reviews": 1145,
-       "priceUSD": 1078,
-       "nights": 8,
-       "link": "https://www.booking.com/hotel/th/glow-bangkok-riverside.html?checkin=2026-11-21&checkout=2026-11-29&group_adults=4&group_children=2&age=8&age=12&no_rooms=2&selected_currency=USD",
-       "rooms": 2
-      },
-      "totalUSD": 9155,
-      "perPersonUSD": 1526
-     }
-    },
-    {
-     "dest": "Phuket",
-     "flag": "🇹🇭",
-     "type": "beach",
-     "flight": {
-      "price": 2068,
-      "departsLocal": "2026-11-21T19:15:00",
-      "arrivesLocal": "2026-11-23T08:05:00",
-      "durationSec": 114600,
-      "stops": 2,
-      "stopCity": "Athens",
-      "returnDeparts": "2026-11-29T13:20:00",
-      "returnDuration": 105300,
-      "link": "https://kiwi.com/u/s8zxx9"
-     },
-     "hotel": {
-      "name": "The Passion Nest - SHA Plus Certified",
-      "score": 8.9,
-      "stars": 3,
-      "reviews": 674,
-      "priceUSD": 260,
-      "nights": 8,
-      "link": "https://www.booking.com/hotel/th/the-passion-nest.html?checkin=2026-11-21&checkout=2026-11-29&group_adults=2&no_rooms=1&selected_currency=USD"
-     },
-     "totalUSD": 2328,
-     "perPersonUSD": 1164,
-     "family": {
-      "flight": {
-       "price": 7303,
-       "departsLocal": "2026-11-21T19:05:00",
-       "arrivesLocal": "2026-11-22T17:50:00",
-       "durationSec": 63900,
-       "stops": 1,
-       "stopCity": "Abu Dhabi",
-       "returnDeparts": "2026-11-29T15:15:00",
-       "returnDuration": 87600,
-       "link": "https://kiwi.com/u/8bb3dkm"
-      },
-      "hotel": {
-       "name": "Blu Monkey Hub and Hotel Phuket Town",
-       "score": 8.2,
-       "stars": 4,
-       "reviews": 1600,
-       "priceUSD": 941,
-       "nights": 8,
-       "link": "https://www.booking.com/hotel/th/blu-monkey-hub-and-hotel.html?checkin=2026-11-21&checkout=2026-11-29&group_adults=4&group_children=2&age=8&age=12&no_rooms=2&selected_currency=USD",
-       "rooms": 2
-      },
-      "totalUSD": 8244,
-      "perPersonUSD": 1374
-     }
-    },
-    {
-     "dest": "Maldives",
-     "flag": "🇲🇻",
-     "type": "beach",
-     "flight": {
-      "price": 1997,
-      "departsLocal": "2026-11-21T23:50:00",
-      "arrivesLocal": "2026-11-23T09:45:00",
-      "durationSec": 111300,
-      "stops": 1,
-      "stopCity": "Baku",
-      "returnDeparts": "2026-11-29T12:50:00",
-      "returnDuration": 88800,
-      "link": "https://kiwi.com/u/ty3h9vc"
-     },
-     "hotel": {
-      "name": "Sunview Residence",
-      "score": 9.0,
-      "stars": 4,
-      "reviews": 92,
-      "priceUSD": 360,
-      "nights": 8,
-      "link": "https://www.booking.com/hotel/mv/sunview-residence-kaafu-kaashidhoo.html?checkin=2026-11-21&checkout=2026-11-29&group_adults=2&no_rooms=1&selected_currency=USD"
-     },
-     "totalUSD": 2357,
-     "perPersonUSD": 1178,
-     "family": {
-      "flight": {
-       "price": 7568,
-       "departsLocal": "2026-11-22T06:30:00",
-       "arrivesLocal": "2026-11-23T05:05:00",
-       "durationSec": 70500,
-       "stops": 2,
-       "stopCity": "Athens",
-       "returnDeparts": "2026-11-29T21:35:00",
-       "returnDuration": 62400,
-       "link": "https://kiwi.com/u/8jwdbvv"
-      },
-      "hotel": {
-       "name": "Araamu Hotels Maldives at Dhiffushi",
-       "score": 8.8,
-       "stars": 4,
-       "reviews": 337,
-       "priceUSD": 3020,
-       "nights": 7,
-       "link": "https://www.booking.com/hotel/mv/araamu-holidays-amp-spa.html?checkin=2026-11-22&checkout=2026-11-29&group_adults=4&group_children=2&age=8&age=12&no_rooms=2&selected_currency=USD",
-       "rooms": 2
-      },
-      "totalUSD": 10588,
-      "perPersonUSD": 1765
-     }
-    }
-   ]
-  },
-  {
-   "label": "Sun 29 Nov",
-   "departure": "2026-11-29",
-   "return": "2026-12-06",
-   "destinations": [
-    {
-     "dest": "Budapest",
-     "flag": "🇭🇺",
-     "type": "city",
-     "flight": {
-      "price": 334,
-      "departsLocal": "2026-11-28T19:30:00",
-      "arrivesLocal": "2026-11-28T22:05:00",
-      "durationSec": 12900,
-      "stops": 0,
-      "stopCity": null,
-      "returnDeparts": "2026-12-06T05:00:00",
-      "returnDuration": 11700,
-      "link": "https://kiwi.com/u/dhtc3hq"
-     },
-     "hotel": {
-      "name": "Hotel Luna Budapest",
-      "score": 8.1,
-      "stars": 3,
-      "reviews": 778,
-      "priceUSD": 733,
-      "nights": 8,
-      "link": "https://www.booking.com/hotel/hu/lunabudapest.html?checkin=2026-11-28&checkout=2026-12-06&group_adults=2&no_rooms=1&selected_currency=USD"
-     },
-     "totalUSD": 1067,
-     "perPersonUSD": 534,
-     "family": {
-      "flight": {
-       "price": 1014,
-       "departsLocal": "2026-11-28T19:30:00",
-       "arrivesLocal": "2026-11-28T22:05:00",
-       "durationSec": 12900,
-       "stops": 0,
-       "stopCity": null,
-       "returnDeparts": "2026-12-06T05:00:00",
-       "returnDuration": 11700,
-       "link": "https://kiwi.com/u/g4u8s4"
-      },
-      "hotel": {
-       "name": "The Amberlyn Suite Hotel",
-       "score": 9.1,
-       "stars": 4,
-       "reviews": 5984,
-       "priceUSD": 2979,
-       "nights": 8,
-       "link": "https://www.booking.com/hotel/hu/the-amberlyn-aparthotel.html?checkin=2026-11-28&checkout=2026-12-06&group_adults=4&group_children=2&age=8&age=12&no_rooms=2&selected_currency=USD",
-       "rooms": 2
-      },
-      "totalUSD": 3993,
-      "perPersonUSD": 666
-     }
-    },
-    {
-     "dest": "Tenerife",
-     "flag": "🇪🇸",
-     "type": "beach",
-     "flight": {
-      "price": 730,
-      "departsLocal": "2026-11-28T21:25:00",
-      "arrivesLocal": "2026-11-29T12:35:00",
-      "durationSec": 61800,
-      "stops": 1,
-      "stopCity": "London",
-      "returnDeparts": "2026-12-06T14:10:00",
-      "returnDuration": 35100,
-      "link": "https://kiwi.com/u/h9d5kn"
-     },
-     "hotel": {
-      "name": "Coral La Quinta Park Suites",
-      "score": 8.8,
-      "stars": 4,
-      "reviews": 590,
-      "priceUSD": 556,
-      "nights": 8,
-      "link": "https://www.booking.com/hotel/es/coral-vistas-la-quinta-apartments.html?checkin=2026-11-28&checkout=2026-12-06&group_adults=2&no_rooms=1&selected_currency=USD"
-     },
-     "totalUSD": 1286,
-     "perPersonUSD": 643,
-     "family": {
-      "flight": {
-       "price": 2504,
-       "departsLocal": "2026-11-29T06:00:00",
-       "arrivesLocal": "2026-11-29T13:55:00",
-       "durationSec": 35700,
-       "stops": 1,
-       "stopCity": "Madrid",
-       "returnDeparts": "2026-12-06T16:20:00",
-       "returnDuration": 36600,
-       "link": "https://kiwi.com/u/br9v4nw"
-      },
-      "hotel": {
-       "name": "Alua Tenerife - Hyatt Inclusive Collection",
-       "score": 8.3,
-       "stars": 4,
-       "reviews": 3491,
-       "priceUSD": 1807,
-       "nights": 7,
-       "link": "https://www.booking.com/hotel/es/aluatenerife.html?checkin=2026-11-29&checkout=2026-12-06&group_adults=4&group_children=2&age=8&age=12&no_rooms=2&selected_currency=USD",
-       "rooms": 2
-      },
-      "totalUSD": 4311,
-      "perPersonUSD": 718
-     }
-    },
-    {
-     "dest": "Prague",
-     "flag": "🇨🇿",
-     "type": "city",
-     "flight": {
-      "price": 574,
-      "departsLocal": "2026-11-28T19:30:00",
-      "arrivesLocal": "2026-11-29T07:00:00",
-      "durationSec": 45000,
-      "stops": 1,
-      "stopCity": "Budapest",
-      "returnDeparts": "2026-12-06T06:15:00",
-      "returnDuration": 52500,
-      "link": "https://kiwi.com/u/fvzn4f"
-     },
-     "hotel": {
-      "name": "Post 120 Suites",
-      "score": 8.6,
-      "stars": 4,
-      "reviews": 10589,
-      "priceUSD": 918,
-      "nights": 8,
-      "link": "https://www.booking.com/hotel/cz/post-120-suites.html?checkin=2026-11-28&checkout=2026-12-06&group_adults=2&no_rooms=1&selected_currency=USD"
-     },
-     "totalUSD": 1492,
-     "perPersonUSD": 746,
-     "family": {
-      "flight": {
-       "price": 2331,
-       "departsLocal": "2026-11-29T05:20:00",
-       "arrivesLocal": "2026-11-29T12:10:00",
-       "durationSec": 28200,
-       "stops": 1,
-       "stopCity": "Warsaw",
-       "returnDeparts": "2026-12-06T19:40:00",
-       "returnDuration": 25500,
-       "link": "https://kiwi.com/u/yccnqr"
-      },
-      "hotel": {
-       "name": "Kinsky Garden Apartments and Suites by Dwellfort",
-       "score": 9.1,
-       "stars": 4,
-       "reviews": 1081,
-       "priceUSD": 1726,
-       "nights": 7,
-       "link": "https://www.booking.com/hotel/cz/kinsky-garden-apartments-and-suites.html?checkin=2026-11-29&checkout=2026-12-06&group_adults=4&group_children=2&age=8&age=12&no_rooms=2&selected_currency=USD",
-       "rooms": 2
-      },
-      "totalUSD": 4057,
-      "perPersonUSD": 676
-     }
-    },
-    {
-     "dest": "Vienna",
-     "flag": "🇦🇹",
-     "type": "city",
-     "flight": {
-      "price": 711,
-      "departsLocal": "2026-11-29T05:55:00",
-      "arrivesLocal": "2026-11-29T08:40:00",
-      "durationSec": 13500,
-      "stops": 0,
-      "stopCity": null,
-      "returnDeparts": "2026-12-06T10:20:00",
-      "returnDuration": 12300,
-      "link": "https://kiwi.com/u/5x2fsr2"
-     },
-     "hotel": {
-      "name": "The Social Hub Vienna Extended Stay",
-      "score": 8.9,
-      "stars": 4,
-      "reviews": 630,
-      "priceUSD": 868,
-      "nights": 7,
-      "link": "https://www.booking.com/hotel/at/the-social-hub-vienna-extended-stay.html?checkin=2026-11-29&checkout=2026-12-06&group_adults=2&no_rooms=1&selected_currency=USD"
-     },
-     "totalUSD": 1579,
-     "perPersonUSD": 790,
-     "family": {
-      "flight": {
-       "price": 1970,
-       "departsLocal": "2026-11-29T05:20:00",
-       "arrivesLocal": "2026-11-29T14:00:00",
-       "durationSec": 34800,
-       "stops": 2,
-       "stopCity": "Larnaca",
-       "returnDeparts": "2026-12-06T10:20:00",
-       "returnDuration": 12300,
-       "link": "https://kiwi.com/u/8smkjcw"
-      },
-      "hotel": {
-       "name": "Stylish Stadlau Apartment - Free Parking",
-       "score": 8.4,
-       "stars": 3,
-       "reviews": 122,
-       "priceUSD": 1752,
-       "nights": 7,
-       "link": "https://www.booking.com/hotel/at/stylish-stadlau-apartment-free-parking.html?checkin=2026-11-29&checkout=2026-12-06&group_adults=4&group_children=2&age=8&age=12&no_rooms=2&selected_currency=USD",
-       "rooms": 2
-      },
-      "totalUSD": 3722,
-      "perPersonUSD": 620
-     }
-    },
-    {
-     "dest": "Dubai",
-     "flag": "🇦🇪",
-     "type": "city",
-     "flight": {
-      "price": 1284,
-      "departsLocal": "2026-11-28T22:00:00",
-      "arrivesLocal": "2026-11-29T15:25:00",
-      "durationSec": 55500,
-      "stops": 1,
-      "stopCity": "Tbilisi",
-      "returnDeparts": "2026-12-06T13:45:00",
-      "returnDuration": 69600,
-      "link": "https://kiwi.com/u/jtfr7pw"
-     },
-     "hotel": {
-      "name": "Citymax Hotel Al Barsha at the Mall",
-      "score": 8.1,
-      "stars": 3,
-      "reviews": 7049,
-      "priceUSD": 502,
-      "nights": 8,
-      "link": "https://www.booking.com/hotel/ae/citymax-al-barsha.html?checkin=2026-11-28&checkout=2026-12-06&group_adults=2&no_rooms=1&selected_currency=USD"
-     },
-     "totalUSD": 1786,
-     "perPersonUSD": 893,
-     "family": {
-      "flight": {
-       "price": 4836,
-       "departsLocal": "2026-11-29T07:00:00",
-       "arrivesLocal": "2026-11-29T16:25:00",
-       "durationSec": 26700,
-       "stops": 1,
-       "stopCity": "Tbilisi",
-       "returnDeparts": "2026-12-06T05:25:00",
-       "returnDuration": 41400,
-       "link": "https://kiwi.com/u/sb4mfqn"
-      },
-      "hotel": {
-       "name": "Citymax Hotel Business Bay",
-       "score": 8.2,
-       "stars": 4,
-       "reviews": 5266,
-       "priceUSD": 1129,
-       "nights": 7,
-       "link": "https://www.booking.com/hotel/ae/citymax-business-bay.html?checkin=2026-11-29&checkout=2026-12-06&group_adults=4&group_children=2&age=8&age=12&no_rooms=2&selected_currency=USD",
-       "rooms": 2
-      },
-      "totalUSD": 5965,
-      "perPersonUSD": 994
-     }
-    },
-    {
-     "dest": "Phuket",
-     "flag": "🇹🇭",
-     "type": "beach",
-     "flight": {
-      "price": 1960,
-      "departsLocal": "2026-11-28T21:35:00",
-      "arrivesLocal": "2026-11-30T11:55:00",
-      "durationSec": 120000,
-      "stops": 3,
-      "stopCity": "Palermo",
-      "returnDeparts": "2026-12-06T21:00:00",
-      "returnDuration": 71700,
-      "link": "https://kiwi.com/u/vuygc6"
-     },
-     "hotel": {
-      "name": "Alleyhill Phuket - Private & Cozy Boutique",
-      "score": 9.4,
-      "stars": 3,
-      "reviews": 954,
-      "priceUSD": 198,
-      "nights": 8,
-      "link": "https://www.booking.com/hotel/th/alleyhill-phuket-phuuekt.html?checkin=2026-11-28&checkout=2026-12-06&group_adults=2&no_rooms=1&selected_currency=USD"
-     },
-     "totalUSD": 2158,
-     "perPersonUSD": 1079,
-     "family": {
-      "flight": {
-       "price": 6603,
-       "departsLocal": "2026-11-28T19:20:00",
-       "arrivesLocal": "2026-11-29T11:55:00",
-       "durationSec": 41700,
-       "stops": 1,
-       "stopCity": "Abu Dhabi",
-       "returnDeparts": "2026-12-06T06:50:00",
-       "returnDuration": 117900,
-       "link": "https://kiwi.com/u/pmzk58x"
-      },
-      "hotel": {
-       "name": "O'nya Phuket Hotel",
-       "score": 8.6,
-       "stars": 3,
-       "reviews": 217,
-       "priceUSD": 814,
-       "nights": 8,
-       "link": "https://www.booking.com/hotel/th/onya-phuket-hotel.html?checkin=2026-11-28&checkout=2026-12-06&group_adults=4&group_children=2&age=8&age=12&no_rooms=2&selected_currency=USD",
-       "rooms": 2
-      },
-      "totalUSD": 7417,
-      "perPersonUSD": 1236
-     }
-    },
-    {
-     "dest": "Bangkok",
-     "flag": "🇹🇭",
-     "type": "exotic",
-     "flight": {
-      "price": 1964,
-      "departsLocal": "2026-11-29T05:20:00",
-      "arrivesLocal": "2026-11-30T10:45:00",
-      "durationSec": 87900,
-      "stops": 2,
-      "stopCity": "Larnaca",
-      "returnDeparts": "2026-12-06T14:00:00",
-      "returnDuration": 56400,
-      "link": "https://kiwi.com/u/pnn4q7"
-     },
-     "hotel": {
-      "name": "The Quarter Ploenchit by UHG",
-      "score": 8.4,
-      "stars": 4,
-      "reviews": 3419,
-      "priceUSD": 312,
-      "nights": 7,
-      "link": "https://www.booking.com/hotel/th/the-quarter-ploenchit-by-uhg.html?checkin=2026-11-29&checkout=2026-12-06&group_adults=2&no_rooms=1&selected_currency=USD"
-     },
-     "totalUSD": 2276,
-     "perPersonUSD": 1138,
-     "family": {
-      "flight": {
-       "price": 5483,
-       "departsLocal": "2026-11-29T05:20:00",
-       "arrivesLocal": "2026-11-30T10:45:00",
-       "durationSec": 87900,
-       "stops": 2,
-       "stopCity": "Larnaca",
-       "returnDeparts": "2026-12-06T14:00:00",
-       "returnDuration": 56400,
-       "link": "https://kiwi.com/u/bhuhy5"
-      },
-      "hotel": {
-       "name": "SureStay by Best Western Iconic Ari-Jatujak",
-       "score": 8.2,
-       "stars": 4,
-       "reviews": 652,
-       "priceUSD": 661,
-       "nights": 7,
-       "link": "https://www.booking.com/hotel/th/the-iconic-ari-chatuchak.html?checkin=2026-11-29&checkout=2026-12-06&group_adults=4&group_children=2&age=8&age=12&no_rooms=2&selected_currency=USD",
-       "rooms": 2
-      },
-      "totalUSD": 6144,
-      "perPersonUSD": 1024
-     }
-    },
-    {
-     "dest": "Maldives",
-     "flag": "🇲🇻",
-     "type": "beach",
-     "flight": {
-      "price": 2322,
-      "departsLocal": "2026-11-28T19:35:00",
-      "arrivesLocal": "2026-11-30T08:10:00",
-      "durationSec": 120900,
-      "stops": 2,
-      "stopCity": "Rome",
-      "returnDeparts": "2026-12-06T09:15:00",
-      "returnDuration": 106800,
-      "link": "https://kiwi.com/u/7uptmyz"
-     },
-     "hotel": {
-      "name": "Sunview Residence",
-      "score": 9.0,
-      "stars": 4,
-      "reviews": 92,
-      "priceUSD": 412,
-      "nights": 8,
-      "link": "https://www.booking.com/hotel/mv/sunview-residence-kaafu-kaashidhoo.html?checkin=2026-11-28&checkout=2026-12-06&group_adults=2&no_rooms=1&selected_currency=USD"
-     },
-     "totalUSD": 2734,
-     "perPersonUSD": 1367,
-     "family": {
-      "flight": {
-       "price": 8358,
-       "departsLocal": "2026-11-29T05:20:00",
-       "arrivesLocal": "2026-11-30T05:05:00",
-       "durationSec": 74700,
-       "stops": 2,
-       "stopCity": "Athens",
-       "returnDeparts": "2026-12-06T15:10:00",
-       "returnDuration": 73200,
-       "link": "https://kiwi.com/u/ypx5muq"
-      },
-      "hotel": {
-       "name": "Rattehi Inn at Rakeedhoo",
-       "score": 9.8,
-       "stars": 3,
-       "reviews": 140,
-       "priceUSD": 1488,
-       "nights": 7,
-       "link": "https://www.booking.com/hotel/mv/rattehi-inn-at-rakeedhoo.html?checkin=2026-11-29&checkout=2026-12-06&group_adults=4&group_children=2&age=8&age=12&no_rooms=2&selected_currency=USD",
-       "rooms": 2
-      },
-      "totalUSD": 9846,
-      "perPersonUSD": 1641
-     }
-    }
-   ]
-  },
   {
    "label": "Sun 6 Dec",
    "departure": "2026-12-06",
    "return": "2026-12-13",
    "destinations": [
     {
-     "dest": "Prague",
-     "flag": "🇨🇿",
-     "type": "city",
-     "flight": {
-      "price": 1098,
-      "departsLocal": "2026-12-06T05:20:00",
-      "arrivesLocal": "2026-12-06T12:10:00",
-      "durationSec": 28200,
-      "stops": 1,
-      "stopCity": "Warsaw",
-      "returnDeparts": "2026-12-13T19:40:00",
-      "returnDuration": 25500,
-      "link": "https://kiwi.com/u/t7rykn"
-     },
-     "hotel": {
-      "name": "Czech Inn",
-      "score": 8.2,
-      "stars": 3,
-      "reviews": 4089,
-      "priceUSD": 243,
-      "nights": 7,
-      "link": "https://www.booking.com/hotel/cz/czech-inn.html?checkin=2026-12-06&checkout=2026-12-13&group_adults=2&no_rooms=1&selected_currency=USD"
-     },
-     "totalUSD": 1341,
-     "perPersonUSD": 670,
-     "family": {
-      "flight": {
-       "price": 3174,
-       "departsLocal": "2026-12-06T05:20:00",
-       "arrivesLocal": "2026-12-06T12:10:00",
-       "durationSec": 28200,
-       "stops": 1,
-       "stopCity": "Warsaw",
-       "returnDeparts": "2026-12-13T19:40:00",
-       "returnDuration": 25500,
-       "link": "https://kiwi.com/u/83qbbn"
-      },
-      "hotel": {
-       "name": "Petrin Tower Residence",
-       "score": 9.0,
-       "stars": 4,
-       "reviews": 4759,
-       "priceUSD": 2555,
-       "nights": 7,
-       "link": "https://www.booking.com/hotel/cz/petrin-tower-residence-hlavni-mesto-praha.html?checkin=2026-12-06&checkout=2026-12-13&group_adults=4&group_children=2&age=8&age=12&no_rooms=2&selected_currency=USD",
-       "rooms": 2
-      },
-      "totalUSD": 5729,
-      "perPersonUSD": 955
-     }
-    },
-    {
      "dest": "Tenerife",
      "flag": "🇪🇸",
      "type": "beach",
      "flight": {
-      "price": 1018,
+      "price": 1179,
       "departsLocal": "2026-12-05T21:35:00",
-      "arrivesLocal": "2026-12-06T11:35:00",
-      "durationSec": 57600,
+      "arrivesLocal": "2026-12-06T11:15:00",
+      "durationSec": 56400,
       "stops": 1,
       "stopCity": "London",
-      "returnDeparts": "2026-12-13T19:05:00",
-      "returnDuration": 64500,
-      "link": "https://kiwi.com/u/rq3mf5"
+      "returnDeparts": "2026-12-13T19:10:00",
+      "returnDuration": 43500,
+      "link": "https://kiwi.com/u/mzn39wmw9p"
      },
      "hotel": {
-      "name": "Coral La Quinta Park Suites",
-      "score": 8.8,
-      "stars": 4,
-      "reviews": 590,
-      "priceUSD": 556,
-      "nights": 8,
-      "link": "https://www.booking.com/hotel/es/coral-vistas-la-quinta-apartments.html?checkin=2026-12-05&checkout=2026-12-13&group_adults=2&no_rooms=1&selected_currency=USD"
-     },
-     "totalUSD": 1574,
-     "perPersonUSD": 787,
-     "family": {
-      "flight": {
-       "price": 4126,
-       "departsLocal": "2026-12-06T06:00:00",
-       "arrivesLocal": "2026-12-06T14:05:00",
-       "durationSec": 36300,
-       "stops": 1,
-       "stopCity": "Madrid",
-       "returnDeparts": "2026-12-13T17:55:00",
-       "returnDuration": 66300,
-       "link": "https://kiwi.com/u/bnwqpg"
-      },
-      "hotel": {
-       "name": "Landmar Costa los Gigantes Family Resort",
-       "score": 8.5,
-       "stars": 4,
-       "reviews": 1179,
-       "priceUSD": 3079,
-       "nights": 7,
-       "link": "https://www.booking.com/hotel/es/landmar-costa-los-gigantes.html?checkin=2026-12-06&checkout=2026-12-13&group_adults=4&group_children=2&age=8&age=12&no_rooms=2&selected_currency=USD",
-       "rooms": 2
-      },
-      "totalUSD": 7205,
-      "perPersonUSD": 1201
-     }
-    },
-    {
-     "dest": "Vienna",
-     "flag": "🇦🇹",
-     "type": "city",
-     "flight": {
-      "price": 781,
-      "departsLocal": "2026-12-06T08:00:00",
-      "arrivesLocal": "2026-12-06T13:20:00",
-      "durationSec": 22800,
-      "stops": 1,
-      "stopCity": "Larnaca",
-      "returnDeparts": "2026-12-13T06:20:00",
-      "returnDuration": 56100,
-      "link": "https://kiwi.com/u/u8xf6hg"
-     },
-     "hotel": {
-      "name": "The Social Hub Vienna Extended Stay",
+      "name": "Casa in The Clouds",
       "score": 8.9,
-      "stars": 4,
-      "reviews": 630,
-      "priceUSD": 880,
-      "nights": 7,
-      "link": "https://www.booking.com/hotel/at/the-social-hub-vienna-extended-stay.html?checkin=2026-12-06&checkout=2026-12-13&group_adults=2&no_rooms=1&selected_currency=USD"
+      "stars": 3,
+      "reviews": 164,
+      "priceUSD": 689,
+      "nights": 8,
+      "link": "https://www.booking.com/hotel/es/vivienda-vacacional-las-nubes.html?checkin=2026-12-05&checkout=2026-12-13&group_adults=2&no_rooms=1&selected_currency=USD"
      },
-     "totalUSD": 1661,
-     "perPersonUSD": 830,
+     "totalUSD": 1868,
+     "perPersonUSD": 934,
      "family": {
       "flight": {
-       "price": 2638,
-       "departsLocal": "2026-12-06T08:00:00",
-       "arrivesLocal": "2026-12-06T13:20:00",
-       "durationSec": 22800,
+       "price": 4099,
+       "departsLocal": "2026-12-05T21:35:00",
+       "arrivesLocal": "2026-12-06T11:15:00",
+       "durationSec": 56400,
        "stops": 1,
-       "stopCity": "Larnaca",
-       "returnDeparts": "2026-12-13T06:20:00",
-       "returnDuration": 36000,
-       "link": "https://kiwi.com/u/3upxb9k"
+       "stopCity": "London",
+       "returnDeparts": "2026-12-13T14:10:00",
+       "returnDuration": 35100,
+       "link": "https://kiwi.com/u/t9m97ykhp7"
       },
       "hotel": {
-       "name": "The Social Hub Vienna Extended Stay",
-       "score": 8.9,
+       "name": "Medano Beach Villas",
+       "score": 9.1,
        "stars": 4,
-       "reviews": 630,
-       "priceUSD": 2639,
-       "nights": 7,
-       "link": "https://www.booking.com/hotel/at/the-social-hub-vienna-extended-stay.html?checkin=2026-12-06&checkout=2026-12-13&group_adults=4&group_children=2&age=8&age=12&no_rooms=2&selected_currency=USD",
-       "rooms": 2
+       "reviews": 328,
+       "priceUSD": 1006,
+       "nights": 8,
+       "rooms": 2,
+       "link": "https://www.booking.com/hotel/es/medano-beach-villas.html?checkin=2026-12-05&checkout=2026-12-13&group_adults=4&group_children=2&age=8&age=12&no_rooms=2&selected_currency=USD"
       },
-      "totalUSD": 5277,
-      "perPersonUSD": 880
+      "totalUSD": 5105,
+      "perPersonUSD": 851
      }
     },
     {
@@ -1015,7 +65,7 @@
      "flag": "🇭🇺",
      "type": "city",
      "flight": {
-      "price": 868,
+      "price": 988,
       "departsLocal": "2026-12-05T19:30:00",
       "arrivesLocal": "2026-12-05T22:05:00",
       "durationSec": 12900,
@@ -1023,22 +73,22 @@
       "stopCity": null,
       "returnDeparts": "2026-12-13T05:00:00",
       "returnDuration": 11700,
-      "link": "https://kiwi.com/u/k6czv9"
+      "link": "https://kiwi.com/u/zvdzzdfb9b"
      },
      "hotel": {
-      "name": "Walzer Hotel",
-      "score": 8.4,
-      "stars": 3,
-      "reviews": 1191,
-      "priceUSD": 886,
+      "name": "TRIBE Budapest Airport",
+      "score": 9.0,
+      "stars": 4,
+      "reviews": 4212,
+      "priceUSD": 1313,
       "nights": 8,
-      "link": "https://www.booking.com/hotel/hu/walzer-restaurant.html?checkin=2026-12-05&checkout=2026-12-13&group_adults=2&no_rooms=1&selected_currency=USD"
+      "link": "https://www.booking.com/hotel/hu/tribe-budapest-airport.html?checkin=2026-12-05&checkout=2026-12-13&group_adults=2&no_rooms=1&selected_currency=USD"
      },
-     "totalUSD": 1754,
-     "perPersonUSD": 877,
+     "totalUSD": 2301,
+     "perPersonUSD": 1151,
      "family": {
       "flight": {
-       "price": 2644,
+       "price": 2976,
        "departsLocal": "2026-12-05T19:30:00",
        "arrivesLocal": "2026-12-05T22:05:00",
        "durationSec": 12900,
@@ -1046,20 +96,124 @@
        "stopCity": null,
        "returnDeparts": "2026-12-13T05:00:00",
        "returnDuration": 11700,
-       "link": "https://kiwi.com/u/jfk2xvr"
+       "link": "https://kiwi.com/u/8vhpk33p4u"
       },
       "hotel": {
-       "name": "CZECH INN Hotel Ferenc",
+       "name": "Ensana Grand Margaret Island",
        "score": 8.9,
        "stars": 4,
-       "reviews": 5053,
-       "priceUSD": 3130,
+       "reviews": 6623,
+       "priceUSD": 4842,
        "nights": 8,
-       "link": "https://www.booking.com/hotel/hu/achat-premium-budapest.html?checkin=2026-12-05&checkout=2026-12-13&group_adults=4&group_children=2&age=8&age=12&no_rooms=2&selected_currency=USD",
-       "rooms": 2
+       "rooms": 2,
+       "link": "https://www.booking.com/hotel/hu/margitszigetgrand.html?checkin=2026-12-05&checkout=2026-12-13&group_adults=4&group_children=2&age=8&age=12&no_rooms=2&selected_currency=USD"
       },
-      "totalUSD": 5774,
-      "perPersonUSD": 962
+      "totalUSD": 7818,
+      "perPersonUSD": 1303
+     }
+    },
+    {
+     "dest": "Prague",
+     "flag": "🇨🇿",
+     "type": "city",
+     "flight": {
+      "price": 1253,
+      "departsLocal": "2026-12-05T19:30:00",
+      "arrivesLocal": "2026-12-06T07:00:00",
+      "durationSec": 45000,
+      "stops": 1,
+      "stopCity": "Budapest",
+      "returnDeparts": "2026-12-13T09:10:00",
+      "returnDuration": 45900,
+      "link": "https://kiwi.com/u/njfbgusjxt"
+     },
+     "hotel": {
+      "name": "Post 120 Suites",
+      "score": 8.6,
+      "stars": 4,
+      "reviews": 10602,
+      "priceUSD": 1307,
+      "nights": 8,
+      "link": "https://www.booking.com/hotel/cz/post-120-suites.html?checkin=2026-12-05&checkout=2026-12-13&group_adults=2&no_rooms=1&selected_currency=USD"
+     },
+     "totalUSD": 2560,
+     "perPersonUSD": 1280,
+     "family": {
+      "flight": {
+       "price": 4183,
+       "departsLocal": "2026-12-05T19:30:00",
+       "arrivesLocal": "2026-12-06T07:00:00",
+       "durationSec": 45000,
+       "stops": 1,
+       "stopCity": "Budapest",
+       "returnDeparts": "2026-12-13T23:45:00",
+       "returnDuration": 13800,
+       "link": "https://kiwi.com/u/ss7k4k558w"
+      },
+      "hotel": {
+       "name": "Hotel Golf Prague",
+       "score": 9.0,
+       "stars": 4,
+       "reviews": 6328,
+       "priceUSD": 5627,
+       "nights": 8,
+       "rooms": 2,
+       "link": "https://www.booking.com/hotel/cz/golf-superior.html?checkin=2026-12-05&checkout=2026-12-13&group_adults=4&group_children=2&age=8&age=12&no_rooms=2&selected_currency=USD"
+      },
+      "totalUSD": 9810,
+      "perPersonUSD": 1635
+     }
+    },
+    {
+     "dest": "Vienna",
+     "flag": "🇦🇹",
+     "type": "city",
+     "flight": {
+      "price": 1026,
+      "departsLocal": "2026-12-05T21:35:00",
+      "arrivesLocal": "2026-12-06T09:50:00",
+      "durationSec": 47700,
+      "stops": 1,
+      "stopCity": "London",
+      "returnDeparts": "2026-12-13T06:20:00",
+      "returnDuration": 27600,
+      "link": "https://kiwi.com/u/w7bv32h3yz"
+     },
+     "hotel": {
+      "name": "Limehome Vienna Favoritenstr",
+      "score": 8.6,
+      "stars": 3,
+      "reviews": 7339,
+      "priceUSD": 1585,
+      "nights": 8,
+      "link": "https://www.booking.com/hotel/at/limehome-vienna-favoritenstr.html?checkin=2026-12-05&checkout=2026-12-13&group_adults=2&no_rooms=1&selected_currency=USD"
+     },
+     "totalUSD": 2611,
+     "perPersonUSD": 1306,
+     "family": {
+      "flight": {
+       "price": 3505,
+       "departsLocal": "2026-12-06T05:55:00",
+       "arrivesLocal": "2026-12-06T08:40:00",
+       "durationSec": 13500,
+       "stops": 0,
+       "stopCity": null,
+       "returnDeparts": "2026-12-13T06:20:00",
+       "returnDuration": 27300,
+       "link": "https://kiwi.com/u/xpm43b3s5k"
+      },
+      "hotel": {
+       "name": "Symphony Apartments Vienna - Garden, Terrace and Grill",
+       "score": 8.2,
+       "stars": 4,
+       "reviews": 245,
+       "priceUSD": 2058,
+       "nights": 7,
+       "rooms": 2,
+       "link": "https://www.booking.com/hotel/at/symphony-apartments-22-garden-terrace-and-grill.html?checkin=2026-12-06&checkout=2026-12-13&group_adults=4&group_children=2&age=8&age=12&no_rooms=2&selected_currency=USD"
+      },
+      "totalUSD": 5563,
+      "perPersonUSD": 927
      }
     },
     {
@@ -1067,51 +221,51 @@
      "flag": "🇦🇪",
      "type": "city",
      "flight": {
-      "price": 1719,
-      "departsLocal": "2026-12-05T19:10:00",
-      "arrivesLocal": "2026-12-06T11:45:00",
-      "durationSec": 52500,
-      "stops": 3,
-      "stopCity": "Athens",
-      "returnDeparts": "2026-12-13T17:30:00",
-      "returnDuration": 12900,
-      "link": "https://kiwi.com/u/kb6vck"
+      "price": 2013,
+      "departsLocal": "2026-12-05T22:40:00",
+      "arrivesLocal": "2026-12-06T04:30:00",
+      "durationSec": 13800,
+      "stops": 0,
+      "stopCity": null,
+      "returnDeparts": "2026-12-13T14:35:00",
+      "returnDuration": 15300,
+      "link": "https://kiwi.com/u/x2xz89d5nn"
      },
      "hotel": {
-      "name": "Citymax Hotel Business Bay",
-      "score": 8.2,
+      "name": "Luxe Grand Hotel - Dubai",
+      "score": 8.6,
       "stars": 4,
-      "reviews": 5266,
-      "priceUSD": 561,
+      "reviews": 505,
+      "priceUSD": 644,
       "nights": 8,
-      "link": "https://www.booking.com/hotel/ae/citymax-business-bay.html?checkin=2026-12-05&checkout=2026-12-13&group_adults=2&no_rooms=1&selected_currency=USD"
+      "link": "https://www.booking.com/hotel/ae/luxe-grand-formerly-abjar-grand.html?checkin=2026-12-05&checkout=2026-12-13&group_adults=2&no_rooms=1&selected_currency=USD"
      },
-     "totalUSD": 2280,
-     "perPersonUSD": 1140,
+     "totalUSD": 2657,
+     "perPersonUSD": 1329,
      "family": {
       "flight": {
-       "price": 6094,
-       "departsLocal": "2026-12-06T07:00:00",
-       "arrivesLocal": "2026-12-07T09:00:00",
-       "durationSec": 86400,
-       "stops": 1,
-       "stopCity": "Tbilisi",
-       "returnDeparts": "2026-12-13T17:30:00",
-       "returnDuration": 12900,
-       "link": "https://kiwi.com/u/ptmj5b"
+       "price": 6041,
+       "departsLocal": "2026-12-05T22:40:00",
+       "arrivesLocal": "2026-12-06T04:30:00",
+       "durationSec": 13800,
+       "stops": 0,
+       "stopCity": null,
+       "returnDeparts": "2026-12-13T14:35:00",
+       "returnDuration": 15300,
+       "link": "https://kiwi.com/u/9b8bqnb2fs"
       },
       "hotel": {
-       "name": "Citymax Hotel Business Bay",
-       "score": 8.2,
+       "name": "Barcelo Business Bay Dubai",
+       "score": 8.8,
        "stars": 4,
-       "reviews": 5266,
-       "priceUSD": 1129,
-       "nights": 7,
-       "link": "https://www.booking.com/hotel/ae/citymax-business-bay.html?checkin=2026-12-06&checkout=2026-12-13&group_adults=4&group_children=2&age=8&age=12&no_rooms=2&selected_currency=USD",
+       "reviews": 2946,
+       "priceUSD": 1573,
+       "link": "https://www.booking.com/hotel/ae/barcelo-business-bay-dubai.html?checkin=2026-12-05&checkout=2026-12-13&group_adults=4&group_children=2&age=8&age=12&no_rooms=2&selected_currency=USD",
+       "nights": 8,
        "rooms": 2
       },
-      "totalUSD": 7223,
-      "perPersonUSD": 1204
+      "totalUSD": 7614,
+      "perPersonUSD": 1269
      }
     },
     {
@@ -1119,51 +273,51 @@
      "flag": "🇹🇭",
      "type": "exotic",
      "flight": {
-      "price": 2210,
-      "departsLocal": "2026-12-06T08:00:00",
-      "arrivesLocal": "2026-12-07T10:25:00",
-      "durationSec": 77100,
-      "stops": 3,
-      "stopCity": "Larnaca",
-      "returnDeparts": "2026-12-13T19:55:00",
-      "returnDuration": 75600,
-      "link": "https://kiwi.com/u/dmz982n"
+      "price": 2530,
+      "departsLocal": "2026-12-05T22:40:00",
+      "arrivesLocal": "2026-12-06T20:10:00",
+      "durationSec": 59400,
+      "stops": 1,
+      "stopCity": "Dubai",
+      "returnDeparts": "2026-12-13T23:00:00",
+      "returnDuration": 70800,
+      "link": "https://kiwi.com/u/gy9s9myypg"
      },
      "hotel": {
-      "name": "Nouvo City Hotel",
-      "score": 8.5,
-      "stars": 4,
-      "reviews": 8868,
-      "priceUSD": 434,
-      "nights": 7,
-      "link": "https://www.booking.com/hotel/th/nouvo-city.html?checkin=2026-12-06&checkout=2026-12-13&group_adults=2&no_rooms=1&selected_currency=USD"
+      "name": "Amarin Inn",
+      "score": 8.8,
+      "stars": 2,
+      "reviews": 226,
+      "priceUSD": 198,
+      "nights": 8,
+      "link": "https://www.booking.com/hotel/th/amarin-inn.html?checkin=2026-12-05&checkout=2026-12-13&group_adults=2&no_rooms=1&selected_currency=USD"
      },
-     "totalUSD": 2644,
-     "perPersonUSD": 1322,
+     "totalUSD": 2728,
+     "perPersonUSD": 1364,
      "family": {
       "flight": {
-       "price": 8230,
-       "departsLocal": "2026-12-05T19:20:00",
-       "arrivesLocal": "2026-12-06T11:35:00",
-       "durationSec": 40500,
+       "price": 7591,
+       "departsLocal": "2026-12-05T22:40:00",
+       "arrivesLocal": "2026-12-06T20:10:00",
+       "durationSec": 59400,
        "stops": 1,
-       "stopCity": "Abu Dhabi",
-       "returnDeparts": "2026-12-13T22:20:00",
-       "returnDuration": 54600,
-       "link": "https://kiwi.com/u/vrz8mk9"
+       "stopCity": "Dubai",
+       "returnDeparts": "2026-12-13T23:00:00",
+       "returnDuration": 70800,
+       "link": "https://kiwi.com/u/vvg4vnwpxs"
       },
       "hotel": {
        "name": "Nouvo City Hotel",
        "score": 8.5,
        "stars": 4,
-       "reviews": 8868,
-       "priceUSD": 1057,
-       "nights": 8,
+       "reviews": 8823,
+       "priceUSD": 1465,
        "link": "https://www.booking.com/hotel/th/nouvo-city.html?checkin=2026-12-05&checkout=2026-12-13&group_adults=4&group_children=2&age=8&age=12&no_rooms=2&selected_currency=USD",
+       "nights": 8,
        "rooms": 2
       },
-      "totalUSD": 9287,
-      "perPersonUSD": 1548
+      "totalUSD": 9056,
+      "perPersonUSD": 1509
      }
     },
     {
@@ -1171,51 +325,51 @@
      "flag": "🇹🇭",
      "type": "beach",
      "flight": {
-      "price": 2433,
-      "departsLocal": "2026-12-06T08:00:00",
-      "arrivesLocal": "2026-12-07T10:15:00",
-      "durationSec": 76500,
+      "price": 2581,
+      "departsLocal": "2026-12-05T23:30:00",
+      "arrivesLocal": "2026-12-07T09:40:00",
+      "durationSec": 105000,
       "stops": 3,
-      "stopCity": "Larnaca",
-      "returnDeparts": "2026-12-13T20:20:00",
-      "returnDuration": 80100,
-      "link": "https://kiwi.com/u/r7jbys"
+      "stopCity": "Athens",
+      "returnDeparts": "2026-12-13T15:40:00",
+      "returnDuration": 67500,
+      "link": "https://kiwi.com/u/p7vn5cb3tc"
      },
      "hotel": {
-      "name": "A2 Pool Resort, Phuket Town",
-      "score": 8.3,
-      "stars": 4,
-      "reviews": 669,
-      "priceUSD": 406,
-      "nights": 7,
-      "link": "https://www.booking.com/hotel/th/a2-resort-phuket.html?checkin=2026-12-06&checkout=2026-12-13&group_adults=2&no_rooms=1&selected_currency=USD"
+      "name": "The Passion Nest - SHA Plus Certified",
+      "score": 9.0,
+      "stars": 3,
+      "reviews": 676,
+      "priceUSD": 260,
+      "nights": 8,
+      "link": "https://www.booking.com/hotel/th/the-passion-nest.html?checkin=2026-12-05&checkout=2026-12-13&group_adults=2&no_rooms=1&selected_currency=USD"
      },
-     "totalUSD": 2839,
-     "perPersonUSD": 1420,
+     "totalUSD": 2841,
+     "perPersonUSD": 1421,
      "family": {
       "flight": {
-       "price": 8501,
-       "departsLocal": "2026-12-06T08:00:00",
-       "arrivesLocal": "2026-12-07T08:05:00",
-       "durationSec": 68700,
-       "stops": 3,
-       "stopCity": "Larnaca",
-       "returnDeparts": "2026-12-13T08:40:00",
-       "returnDuration": 55500,
-       "link": "https://kiwi.com/u/q9gzw3"
+       "price": 8482,
+       "departsLocal": "2026-12-05T19:05:00",
+       "arrivesLocal": "2026-12-06T17:50:00",
+       "durationSec": 63900,
+       "stops": 1,
+       "stopCity": "Abu Dhabi",
+       "returnDeparts": "2026-12-13T15:40:00",
+       "returnDuration": 67500,
+       "link": "https://kiwi.com/u/hg6usxcp84"
       },
       "hotel": {
        "name": "La Moon At Phuket - SHA Extra Plus",
        "score": 8.2,
        "stars": 3,
-       "reviews": 887,
-       "priceUSD": 658,
-       "nights": 7,
-       "link": "https://www.booking.com/hotel/th/phuket-resotel.html?checkin=2026-12-06&checkout=2026-12-13&group_adults=4&group_children=2&age=8&age=12&no_rooms=2&selected_currency=USD",
+       "reviews": 909,
+       "priceUSD": 792,
+       "link": "https://www.booking.com/hotel/th/phuket-resotel.html?checkin=2026-12-05&checkout=2026-12-13&group_adults=4&group_children=2&age=8&age=12&no_rooms=2&selected_currency=USD",
+       "nights": 8,
        "rooms": 2
       },
-      "totalUSD": 9159,
-      "perPersonUSD": 1526
+      "totalUSD": 9274,
+      "perPersonUSD": 1546
      }
     },
     {
@@ -1223,51 +377,51 @@
      "flag": "🇲🇻",
      "type": "beach",
      "flight": {
-      "price": 2585,
-      "departsLocal": "2026-12-05T20:30:00",
-      "arrivesLocal": "2026-12-07T08:10:00",
-      "durationSec": 117600,
-      "stops": 3,
-      "stopCity": "Larnaca",
-      "returnDeparts": "2026-12-13T15:10:00",
-      "returnDuration": 87600,
-      "link": "https://kiwi.com/u/mqyqnz9"
+      "price": 2872,
+      "departsLocal": "2026-12-05T19:05:00",
+      "arrivesLocal": "2026-12-06T14:15:00",
+      "durationSec": 58200,
+      "stops": 1,
+      "stopCity": "Abu Dhabi",
+      "returnDeparts": "2026-12-13T17:45:00",
+      "returnDuration": 78300,
+      "link": "https://kiwi.com/u/mcfzgzsyhj"
      },
      "hotel": {
-      "name": "Koimala Hotel",
-      "score": 9.5,
-      "stars": 4,
-      "reviews": 406,
-      "priceUSD": 408,
+      "name": "Dhoani Maldives Guesthouse",
+      "score": 9.6,
+      "stars": 3,
+      "reviews": 103,
+      "priceUSD": 597,
       "nights": 8,
-      "link": "https://www.booking.com/hotel/mv/koimala.html?checkin=2026-12-05&checkout=2026-12-13&group_adults=2&no_rooms=1&selected_currency=USD"
+      "link": "https://www.booking.com/hotel/mv/dhoani-maldives-guesthouse.html?checkin=2026-12-05&checkout=2026-12-13&group_adults=2&no_rooms=1&selected_currency=USD"
      },
-     "totalUSD": 2993,
-     "perPersonUSD": 1496,
+     "totalUSD": 3469,
+     "perPersonUSD": 1735,
      "family": {
       "flight": {
-       "price": 8455,
-       "departsLocal": "2026-12-06T06:30:00",
-       "arrivesLocal": "2026-12-07T07:50:00",
-       "durationSec": 80400,
-       "stops": 2,
-       "stopCity": "Rome",
-       "returnDeparts": "2026-12-13T21:05:00",
-       "returnDuration": 75300,
-       "link": "https://kiwi.com/u/hxydnt"
+       "price": 8639,
+       "departsLocal": "2026-12-05T19:05:00",
+       "arrivesLocal": "2026-12-06T14:15:00",
+       "durationSec": 58200,
+       "stops": 1,
+       "stopCity": "Abu Dhabi",
+       "returnDeparts": "2026-12-13T21:15:00",
+       "returnDuration": 40200,
+       "link": "https://kiwi.com/u/vum47u6f2c"
       },
       "hotel": {
-       "name": "Stone Beach Club",
-       "score": 9.2,
+       "name": "Araamu Hotels Maldives at Dhiffushi",
+       "score": 8.8,
        "stars": 4,
-       "reviews": 397,
-       "priceUSD": 3947,
-       "nights": 7,
-       "link": "https://www.booking.com/hotel/mv/stone-beach-club-dhiffushi.html?checkin=2026-12-06&checkout=2026-12-13&group_adults=4&group_children=2&age=8&age=12&no_rooms=2&selected_currency=USD",
+       "reviews": 345,
+       "priceUSD": 2586,
+       "link": "https://www.booking.com/hotel/mv/araamu-holidays-amp-spa.html?checkin=2026-12-05&checkout=2026-12-13&group_adults=4&group_children=2&age=8&age=12&no_rooms=2&selected_currency=USD",
+       "nights": 8,
        "rooms": 2
       },
-      "totalUSD": 12402,
-      "perPersonUSD": 2067
+      "totalUSD": 11225,
+      "perPersonUSD": 1871
      }
     }
    ]
@@ -1278,159 +432,55 @@
    "return": "2026-12-20",
    "destinations": [
     {
-     "dest": "Prague",
-     "flag": "🇨🇿",
-     "type": "city",
-     "flight": {
-      "price": 698,
-      "departsLocal": "2026-12-12T19:35:00",
-      "arrivesLocal": "2026-12-13T08:40:00",
-      "durationSec": 50700,
-      "stops": 1,
-      "stopCity": "Rome",
-      "returnDeparts": "2026-12-20T06:15:00",
-      "returnDuration": 52500,
-      "link": "https://kiwi.com/u/nmpr2y9"
-     },
-     "hotel": {
-      "name": "Hostel Little Quarter",
-      "score": 8.5,
-      "stars": 3,
-      "reviews": 862,
-      "priceUSD": 503,
-      "nights": 8,
-      "link": "https://www.booking.com/hotel/cz/little-quarter-hostel.html?checkin=2026-12-12&checkout=2026-12-20&group_adults=2&no_rooms=1&selected_currency=USD"
-     },
-     "totalUSD": 1201,
-     "perPersonUSD": 600,
-     "family": {
-      "flight": {
-       "price": 2807,
-       "departsLocal": "2026-12-13T05:20:00",
-       "arrivesLocal": "2026-12-13T12:10:00",
-       "durationSec": 28200,
-       "stops": 1,
-       "stopCity": "Warsaw",
-       "returnDeparts": "2026-12-20T18:00:00",
-       "returnDuration": 31500,
-       "link": "https://kiwi.com/u/j4x96fm"
-      },
-      "hotel": {
-       "name": "Kinsky Garden Apartments and Suites by Dwellfort",
-       "score": 9.1,
-       "stars": 4,
-       "reviews": 1081,
-       "priceUSD": 1248,
-       "nights": 7,
-       "link": "https://www.booking.com/hotel/cz/kinsky-garden-apartments-and-suites.html?checkin=2026-12-13&checkout=2026-12-20&group_adults=4&group_children=2&age=8&age=12&no_rooms=2&selected_currency=USD",
-       "rooms": 2
-      },
-      "totalUSD": 4055,
-      "perPersonUSD": 676
-     }
-    },
-    {
      "dest": "Tenerife",
      "flag": "🇪🇸",
      "type": "beach",
      "flight": {
-      "price": 771,
-      "departsLocal": "2026-12-12T21:25:00",
-      "arrivesLocal": "2026-12-13T11:15:00",
-      "durationSec": 57000,
+      "price": 683,
+      "departsLocal": "2026-12-12T19:35:00",
+      "arrivesLocal": "2026-12-13T10:05:00",
+      "durationSec": 59400,
       "stops": 1,
-      "stopCity": "London",
-      "returnDeparts": "2026-12-20T14:45:00",
-      "returnDuration": 42300,
-      "link": "https://kiwi.com/u/85kfp8c"
+      "stopCity": "Rome",
+      "returnDeparts": "2026-12-20T18:35:00",
+      "returnDuration": 48000,
+      "link": "https://kiwi.com/u/6mynv45tkv"
      },
      "hotel": {
-      "name": "Apartment Mariposa Azul",
-      "score": 9.1,
-      "stars": 3,
-      "reviews": 141,
-      "priceUSD": 551,
-      "nights": 8,
-      "link": "https://www.booking.com/hotel/es/casa-palo-pique.html?checkin=2026-12-12&checkout=2026-12-20&group_adults=2&no_rooms=1&selected_currency=USD"
-     },
-     "totalUSD": 1322,
-     "perPersonUSD": 661,
-     "family": {
-      "flight": {
-       "price": 2667,
-       "departsLocal": "2026-12-13T06:00:00",
-       "arrivesLocal": "2026-12-13T13:25:00",
-       "durationSec": 33900,
-       "stops": 1,
-       "stopCity": "Madrid",
-       "returnDeparts": "2026-12-20T17:55:00",
-       "returnDuration": 66300,
-       "link": "https://kiwi.com/u/dxzgkt"
-      },
-      "hotel": {
-       "name": "Marinell Collection Palm-Mar",
-       "score": 8.7,
-       "stars": 4,
-       "reviews": 5383,
-       "priceUSD": 1095,
-       "nights": 7,
-       "link": "https://www.booking.com/hotel/es/palm-mar-apartments.html?checkin=2026-12-13&checkout=2026-12-20&group_adults=4&group_children=2&age=8&age=12&no_rooms=2&selected_currency=USD",
-       "rooms": 2
-      },
-      "totalUSD": 3762,
-      "perPersonUSD": 627
-     }
-    },
-    {
-     "dest": "Budapest",
-     "flag": "🇭🇺",
-     "type": "city",
-     "flight": {
-      "price": 519,
-      "departsLocal": "2026-12-12T19:30:00",
-      "arrivesLocal": "2026-12-12T22:05:00",
-      "durationSec": 12900,
-      "stops": 0,
-      "stopCity": null,
-      "returnDeparts": "2026-12-20T13:35:00",
-      "returnDuration": 26100,
-      "link": "https://kiwi.com/u/tz8fn7"
-     },
-     "hotel": {
-      "name": "E41 - Trendy Boutique Apartments - Prime Spot by BQA",
-      "score": 8.0,
+      "name": "Coral La Quinta Park Suites",
+      "score": 8.8,
       "stars": 4,
-      "reviews": 667,
-      "priceUSD": 887,
+      "reviews": 584,
+      "priceUSD": 482,
       "nights": 8,
-      "link": "https://www.booking.com/hotel/hu/e41-boutique-apartments-best-location-by-bqa.html?checkin=2026-12-12&checkout=2026-12-20&group_adults=2&no_rooms=1&selected_currency=USD"
+      "link": "https://www.booking.com/hotel/es/coral-vistas-la-quinta-apartments.html?checkin=2026-12-12&checkout=2026-12-20&group_adults=2&no_rooms=1&selected_currency=USD"
      },
-     "totalUSD": 1406,
-     "perPersonUSD": 703,
+     "totalUSD": 1165,
+     "perPersonUSD": 583,
      "family": {
       "flight": {
-       "price": 1572,
-       "departsLocal": "2026-12-12T19:30:00",
-       "arrivesLocal": "2026-12-12T22:05:00",
-       "durationSec": 12900,
-       "stops": 0,
-       "stopCity": null,
-       "returnDeparts": "2026-12-20T05:00:00",
-       "returnDuration": 11700,
-       "link": "https://kiwi.com/u/rfpxgs"
+       "price": 2049,
+       "departsLocal": "2026-12-12T19:35:00",
+       "arrivesLocal": "2026-12-13T10:05:00",
+       "durationSec": 59400,
+       "stops": 1,
+       "stopCity": "Rome",
+       "returnDeparts": "2026-12-20T18:35:00",
+       "returnDuration": 48000,
+       "link": "https://kiwi.com/u/2dq7qzs92p"
       },
       "hotel": {
-       "name": "Hotel Foldana",
-       "score": 8.9,
+       "name": "Alua Tenerife - Hyatt Inclusive Collection",
+       "score": 8.3,
        "stars": 4,
-       "reviews": 2491,
-       "priceUSD": 1664,
+       "reviews": 3472,
+       "priceUSD": 1802,
        "nights": 8,
-       "link": "https://www.booking.com/hotel/hu/foldana.html?checkin=2026-12-12&checkout=2026-12-20&group_adults=4&group_children=2&age=8&age=12&no_rooms=2&selected_currency=USD",
+       "link": "https://www.booking.com/hotel/es/aluatenerife.html?checkin=2026-12-12&checkout=2026-12-20&group_adults=4&group_children=2&age=8&age=12&no_rooms=2&selected_currency=USD",
        "rooms": 2
       },
-      "totalUSD": 3236,
-      "perPersonUSD": 539
+      "totalUSD": 3851,
+      "perPersonUSD": 642
      }
     },
     {
@@ -1438,7 +488,7 @@
      "flag": "🇦🇹",
      "type": "city",
      "flight": {
-      "price": 662,
+      "price": 766,
       "departsLocal": "2026-12-13T08:00:00",
       "arrivesLocal": "2026-12-13T13:20:00",
       "durationSec": 22800,
@@ -1446,43 +496,147 @@
       "stopCity": "Larnaca",
       "returnDeparts": "2026-12-20T06:20:00",
       "returnDuration": 27300,
-      "link": "https://kiwi.com/u/y38vq2t"
+      "link": "https://kiwi.com/u/5mm4tpgjhk"
      },
      "hotel": {
       "name": "The Social Hub Vienna Extended Stay",
       "score": 8.9,
       "stars": 4,
-      "reviews": 630,
-      "priceUSD": 767,
+      "reviews": 637,
+      "priceUSD": 779,
       "nights": 7,
       "link": "https://www.booking.com/hotel/at/the-social-hub-vienna-extended-stay.html?checkin=2026-12-13&checkout=2026-12-20&group_adults=2&no_rooms=1&selected_currency=USD"
      },
-     "totalUSD": 1429,
-     "perPersonUSD": 714,
+     "totalUSD": 1545,
+     "perPersonUSD": 773,
      "family": {
       "flight": {
-       "price": 2117,
-       "departsLocal": "2026-12-13T08:00:00",
+       "price": 2777,
+       "departsLocal": "2026-12-13T07:00:00",
        "arrivesLocal": "2026-12-13T13:20:00",
-       "durationSec": 22800,
+       "durationSec": 26400,
        "stops": 1,
        "stopCity": "Larnaca",
        "returnDeparts": "2026-12-20T06:20:00",
        "returnDuration": 27300,
-       "link": "https://kiwi.com/u/2r4jxp"
+       "link": "https://kiwi.com/u/f5nqsvrsyg"
       },
       "hotel": {
-       "name": "Apartment Hasengasse - Free Highspeed-Internet",
-       "score": 8.3,
-       "stars": 3,
-       "reviews": 283,
-       "priceUSD": 1622,
+       "name": "The Social Hub Vienna Extended Stay",
+       "score": 8.9,
+       "stars": 4,
+       "reviews": 637,
+       "priceUSD": 2462,
        "nights": 7,
-       "link": "https://www.booking.com/hotel/at/real-living-apartments.html?checkin=2026-12-13&checkout=2026-12-20&group_adults=4&group_children=2&age=8&age=12&no_rooms=2&selected_currency=USD",
+       "link": "https://www.booking.com/hotel/at/the-social-hub-vienna-extended-stay.html?checkin=2026-12-13&checkout=2026-12-20&group_adults=4&group_children=2&age=8&age=12&no_rooms=2&selected_currency=USD",
        "rooms": 2
       },
-      "totalUSD": 3739,
-      "perPersonUSD": 623
+      "totalUSD": 5239,
+      "perPersonUSD": 873
+     }
+    },
+    {
+     "dest": "Budapest",
+     "flag": "🇭🇺",
+     "type": "city",
+     "flight": {
+      "price": 707,
+      "departsLocal": "2026-12-12T19:30:00",
+      "arrivesLocal": "2026-12-12T22:05:00",
+      "durationSec": 12900,
+      "stops": 0,
+      "stopCity": null,
+      "returnDeparts": "2026-12-20T05:00:00",
+      "returnDuration": 11700,
+      "link": "https://kiwi.com/u/ns283xumgb"
+     },
+     "hotel": {
+      "name": "Courtyard by Marriott Budapest City Center",
+      "score": 8.8,
+      "stars": 4,
+      "reviews": 600,
+      "priceUSD": 1226,
+      "nights": 8,
+      "link": "https://www.booking.com/hotel/hu/courtyard-budapest-city-center.html?checkin=2026-12-12&checkout=2026-12-20&group_adults=2&no_rooms=1&selected_currency=USD"
+     },
+     "totalUSD": 1933,
+     "perPersonUSD": 967,
+     "family": {
+      "flight": {
+       "price": 2166,
+       "departsLocal": "2026-12-12T19:30:00",
+       "arrivesLocal": "2026-12-12T22:05:00",
+       "durationSec": 12900,
+       "stops": 0,
+       "stopCity": null,
+       "returnDeparts": "2026-12-20T05:00:00",
+       "returnDuration": 11700,
+       "link": "https://kiwi.com/u/cngxyd5jgd"
+      },
+      "hotel": {
+       "name": "Trendy Deluxe Apartments",
+       "score": 8.6,
+       "stars": 4,
+       "reviews": 1031,
+       "priceUSD": 2569,
+       "nights": 8,
+       "link": "https://www.booking.com/hotel/hu/deluxe-apartments.html?checkin=2026-12-12&checkout=2026-12-20&group_adults=4&group_children=2&age=8&age=12&no_rooms=2&selected_currency=USD",
+       "rooms": 2
+      },
+      "totalUSD": 4735,
+      "perPersonUSD": 789
+     }
+    },
+    {
+     "dest": "Prague",
+     "flag": "🇨🇿",
+     "type": "city",
+     "flight": {
+      "price": 795,
+      "departsLocal": "2026-12-12T21:35:00",
+      "arrivesLocal": "2026-12-13T12:20:00",
+      "durationSec": 56700,
+      "stops": 1,
+      "stopCity": "Palermo",
+      "returnDeparts": "2026-12-20T10:55:00",
+      "returnDuration": 35700,
+      "link": "https://kiwi.com/u/qvhnpm7gp3"
+     },
+     "hotel": {
+      "name": "OREA Hotel Pyramida Praha",
+      "score": 9.1,
+      "stars": 4,
+      "reviews": 19103,
+      "priceUSD": 1414,
+      "nights": 8,
+      "link": "https://www.booking.com/hotel/cz/orea-pyramida.html?checkin=2026-12-12&checkout=2026-12-20&group_adults=2&no_rooms=1&selected_currency=USD"
+     },
+     "totalUSD": 2209,
+     "perPersonUSD": 1105,
+     "family": {
+      "flight": {
+       "price": 2829,
+       "departsLocal": "2026-12-12T21:35:00",
+       "arrivesLocal": "2026-12-13T12:20:00",
+       "durationSec": 56700,
+       "stops": 1,
+       "stopCity": "Palermo",
+       "returnDeparts": "2026-12-20T13:00:00",
+       "returnDuration": 13500,
+       "link": "https://kiwi.com/u/9z7tzucgw8"
+      },
+      "hotel": {
+       "name": "OREA Hotel Pyramida Praha",
+       "score": 9.1,
+       "stars": 4,
+       "reviews": 19103,
+       "priceUSD": 4337,
+       "nights": 8,
+       "link": "https://www.booking.com/hotel/cz/orea-pyramida.html?checkin=2026-12-12&checkout=2026-12-20&group_adults=4&group_children=2&age=8&age=12&no_rooms=2&selected_currency=USD",
+       "rooms": 2
+      },
+      "totalUSD": 7166,
+      "perPersonUSD": 1194
      }
     },
     {
@@ -1490,51 +644,51 @@
      "flag": "🇦🇪",
      "type": "city",
      "flight": {
-      "price": 1141,
-      "departsLocal": "2026-12-13T07:20:00",
-      "arrivesLocal": "2026-12-13T12:45:00",
-      "durationSec": 12300,
+      "price": 1596,
+      "departsLocal": "2026-12-12T22:40:00",
+      "arrivesLocal": "2026-12-13T04:30:00",
+      "durationSec": 13800,
       "stops": 0,
       "stopCity": null,
-      "returnDeparts": "2026-12-20T13:00:00",
-      "returnDuration": 13200,
-      "link": "https://kiwi.com/u/qvs9ncd"
+      "returnDeparts": "2026-12-20T09:30:00",
+      "returnDuration": 15300,
+      "link": "https://kiwi.com/u/4gub3s4hsp"
      },
      "hotel": {
-      "name": "Holiday Inn Dubai Jumeirah Village Circle by IHG",
-      "score": 8.4,
-      "stars": 3,
-      "reviews": 3181,
-      "priceUSD": 419,
-      "nights": 7,
-      "link": "https://www.booking.com/hotel/ae/holiday-inn-dubai-village-circle-by-ihg.html?checkin=2026-12-13&checkout=2026-12-20&group_adults=2&no_rooms=1&selected_currency=USD"
+      "name": "TRYP by Wyndham Dubai",
+      "score": 8.6,
+      "stars": 4,
+      "reviews": 13586,
+      "priceUSD": 647,
+      "nights": 8,
+      "link": "https://www.booking.com/hotel/ae/tryp-by-wyndham-dubai.html?checkin=2026-12-12&checkout=2026-12-20&group_adults=2&no_rooms=1&selected_currency=USD"
      },
-     "totalUSD": 1560,
-     "perPersonUSD": 780,
+     "totalUSD": 2243,
+     "perPersonUSD": 1122,
      "family": {
       "flight": {
-       "price": 3509,
-       "departsLocal": "2026-12-13T07:20:00",
-       "arrivesLocal": "2026-12-13T12:45:00",
-       "durationSec": 12300,
+       "price": 4788,
+       "departsLocal": "2026-12-12T22:40:00",
+       "arrivesLocal": "2026-12-13T04:30:00",
+       "durationSec": 13800,
        "stops": 0,
        "stopCity": null,
-       "returnDeparts": "2026-12-20T13:00:00",
-       "returnDuration": 13200,
-       "link": "https://kiwi.com/u/hw4vzu"
+       "returnDeparts": "2026-12-20T14:30:00",
+       "returnDuration": 15300,
+       "link": "https://kiwi.com/u/u5mdrm7uf2"
       },
       "hotel": {
-       "name": "Savoy Central Hotel Apartments",
-       "score": 8.6,
+       "name": "Hotel Local Dubai, Jumeirah Village Triangle, Autograph Collection",
+       "score": 8.8,
        "stars": 4,
-       "reviews": 2574,
-       "priceUSD": 860,
-       "nights": 7,
-       "link": "https://www.booking.com/hotel/ae/savoy-central-hotel-apartments.html?checkin=2026-12-13&checkout=2026-12-20&group_adults=4&group_children=2&age=8&age=12&no_rooms=2&selected_currency=USD",
+       "reviews": 1876,
+       "priceUSD": 1146,
+       "nights": 8,
+       "link": "https://www.booking.com/hotel/ae/local-at-jumeirah-village-triangle-by-the-first-collection.html?checkin=2026-12-12&checkout=2026-12-20&group_adults=4&group_children=2&age=8&age=12&no_rooms=2&selected_currency=USD",
        "rooms": 2
       },
-      "totalUSD": 4369,
-      "perPersonUSD": 728
+      "totalUSD": 5934,
+      "perPersonUSD": 989
      }
     },
     {
@@ -1542,103 +696,51 @@
      "flag": "🇹🇭",
      "type": "exotic",
      "flight": {
-      "price": 2298,
-      "departsLocal": "2026-12-13T06:00:00",
-      "arrivesLocal": "2026-12-14T08:10:00",
-      "durationSec": 76200,
-      "stops": 2,
-      "stopCity": "Tirana",
-      "returnDeparts": "2026-12-20T20:50:00",
-      "returnDuration": 72300,
-      "link": "https://kiwi.com/u/37qnrcs"
+      "price": 2146,
+      "departsLocal": "2026-12-12T22:40:00",
+      "arrivesLocal": "2026-12-13T20:10:00",
+      "durationSec": 59400,
+      "stops": 1,
+      "stopCity": "Dubai",
+      "returnDeparts": "2026-12-20T23:00:00",
+      "returnDuration": 54600,
+      "link": "https://kiwi.com/u/dsxyns97xm"
      },
      "hotel": {
-      "name": "Bangkok Loft Inn",
-      "score": 8.6,
+      "name": "SureStay by Best Western Siriraj Bangkok",
+      "score": 8.9,
       "stars": 3,
-      "reviews": 713,
-      "priceUSD": 222,
-      "nights": 7,
-      "link": "https://www.booking.com/hotel/th/bangkok-loft-inn-bangkok.html?checkin=2026-12-13&checkout=2026-12-20&group_adults=2&no_rooms=1&selected_currency=USD"
+      "reviews": 324,
+      "priceUSD": 366,
+      "nights": 8,
+      "link": "https://www.booking.com/hotel/th/surestay-by-best-western-siriraj-bangkok.html?checkin=2026-12-12&checkout=2026-12-20&group_adults=2&no_rooms=1&selected_currency=USD"
      },
-     "totalUSD": 2520,
-     "perPersonUSD": 1260,
+     "totalUSD": 2512,
+     "perPersonUSD": 1256,
      "family": {
       "flight": {
-       "price": 7706,
-       "departsLocal": "2026-12-12T19:20:00",
-       "arrivesLocal": "2026-12-13T11:35:00",
-       "durationSec": 40500,
+       "price": 6460,
+       "departsLocal": "2026-12-12T22:40:00",
+       "arrivesLocal": "2026-12-13T20:10:00",
+       "durationSec": 59400,
        "stops": 1,
-       "stopCity": "Abu Dhabi",
-       "returnDeparts": "2026-12-20T19:25:00",
-       "returnDuration": 65100,
-       "link": "https://kiwi.com/u/bjjfuf"
+       "stopCity": "Dubai",
+       "returnDeparts": "2026-12-20T23:00:00",
+       "returnDuration": 54600,
+       "link": "https://kiwi.com/u/yx4g9jhxsq"
       },
       "hotel": {
-       "name": "SureStay by Best Western Iconic Ari-Jatujak",
-       "score": 8.2,
-       "stars": 4,
-       "reviews": 652,
-       "priceUSD": 551,
-       "nights": 8,
-       "link": "https://www.booking.com/hotel/th/the-iconic-ari-chatuchak.html?checkin=2026-12-12&checkout=2026-12-20&group_adults=4&group_children=2&age=8&age=12&no_rooms=2&selected_currency=USD",
-       "rooms": 2
-      },
-      "totalUSD": 8257,
-      "perPersonUSD": 1376
-     }
-    },
-    {
-     "dest": "Phuket",
-     "flag": "🇹🇭",
-     "type": "beach",
-     "flight": {
-      "price": 2567,
-      "departsLocal": "2026-12-13T08:00:00",
-      "arrivesLocal": "2026-12-14T06:30:00",
-      "durationSec": 63000,
-      "stops": 2,
-      "stopCity": "Athens",
-      "returnDeparts": "2026-12-20T21:00:00",
-      "returnDuration": 71700,
-      "link": "https://kiwi.com/u/r5wtg75"
-     },
-     "hotel": {
-      "name": "Le Hua Hotel",
-      "score": 8.1,
-      "stars": 3,
-      "reviews": 225,
-      "priceUSD": 283,
-      "nights": 7,
-      "link": "https://www.booking.com/hotel/th/le-hua.html?checkin=2026-12-13&checkout=2026-12-20&group_adults=2&no_rooms=1&selected_currency=USD"
-     },
-     "totalUSD": 2850,
-     "perPersonUSD": 1425,
-     "family": {
-      "flight": {
-       "price": 7721,
-       "departsLocal": "2026-12-13T08:00:00",
-       "arrivesLocal": "2026-12-14T06:30:00",
-       "durationSec": 63000,
-       "stops": 2,
-       "stopCity": "Athens",
-       "returnDeparts": "2026-12-20T21:00:00",
-       "returnDuration": 71700,
-       "link": "https://kiwi.com/u/qtkqj64"
-      },
-      "hotel": {
-       "name": "Leelawadee Naka",
-       "score": 8.4,
+       "name": "SureStay by Best Western Siriraj Bangkok",
+       "score": 8.9,
        "stars": 3,
-       "reviews": 115,
-       "priceUSD": 672,
-       "nights": 7,
-       "link": "https://www.booking.com/hotel/th/leelawadee-naka.html?checkin=2026-12-13&checkout=2026-12-20&group_adults=4&group_children=2&age=8&age=12&no_rooms=2&selected_currency=USD",
+       "reviews": 324,
+       "priceUSD": 1137,
+       "nights": 8,
+       "link": "https://www.booking.com/hotel/th/surestay-by-best-western-siriraj-bangkok.html?checkin=2026-12-12&checkout=2026-12-20&group_adults=4&group_children=2&age=8&age=12&no_rooms=2&selected_currency=USD",
        "rooms": 2
       },
-      "totalUSD": 8393,
-      "perPersonUSD": 1399
+      "totalUSD": 7597,
+      "perPersonUSD": 1266
      }
     },
     {
@@ -1646,51 +748,949 @@
      "flag": "🇲🇻",
      "type": "beach",
      "flight": {
-      "price": 2315,
-      "departsLocal": "2026-12-12T23:50:00",
-      "arrivesLocal": "2026-12-14T09:45:00",
+      "price": 2231,
+      "departsLocal": "2026-12-12T19:05:00",
+      "arrivesLocal": "2026-12-13T14:15:00",
+      "durationSec": 58200,
+      "stops": 1,
+      "stopCity": "Abu Dhabi",
+      "returnDeparts": "2026-12-20T09:10:00",
+      "returnDuration": 35700,
+      "link": "https://kiwi.com/u/6b6pzfnwnv"
+     },
+     "hotel": {
+      "name": "Araamu Hotels Maldives at Dhiffushi",
+      "score": 8.8,
+      "stars": 4,
+      "reviews": 345,
+      "priceUSD": 755,
+      "nights": 8,
+      "link": "https://www.booking.com/hotel/mv/araamu-holidays-amp-spa.html?checkin=2026-12-12&checkout=2026-12-20&group_adults=2&no_rooms=1&selected_currency=USD"
+     },
+     "totalUSD": 2986,
+     "perPersonUSD": 1493,
+     "family": {
+      "flight": {
+       "price": 6691,
+       "departsLocal": "2026-12-12T19:05:00",
+       "arrivesLocal": "2026-12-13T14:15:00",
+       "durationSec": 58200,
+       "stops": 1,
+       "stopCity": "Abu Dhabi",
+       "returnDeparts": "2026-12-20T09:10:00",
+       "returnDuration": 35700,
+       "link": "https://kiwi.com/u/fvmf4xtg64"
+      },
+      "hotel": {
+       "name": "Araamu Hotels Maldives at Dhiffushi",
+       "score": 8.8,
+       "stars": 4,
+       "reviews": 345,
+       "priceUSD": 2586,
+       "nights": 8,
+       "link": "https://www.booking.com/hotel/mv/araamu-holidays-amp-spa.html?checkin=2026-12-12&checkout=2026-12-20&group_adults=4&group_children=2&age=8&age=12&no_rooms=2&selected_currency=USD",
+       "rooms": 2
+      },
+      "totalUSD": 9277,
+      "perPersonUSD": 1546
+     }
+    },
+    {
+     "dest": "Phuket",
+     "flag": "🇹🇭",
+     "type": "beach",
+     "flight": {
+      "price": 2682,
+      "departsLocal": "2026-12-13T06:30:00",
+      "arrivesLocal": "2026-12-14T10:15:00",
+      "durationSec": 81900,
+      "stops": 2,
+      "stopCity": "Athens",
+      "returnDeparts": "2026-12-20T02:40:00",
+      "returnDuration": 46500,
+      "link": "https://kiwi.com/u/zpbum6gkxb"
+     },
+     "hotel": {
+      "name": "Pearl Hotel Phuket",
+      "score": 8.1,
+      "stars": 4,
+      "reviews": 402,
+      "priceUSD": 510,
+      "nights": 7,
+      "link": "https://www.booking.com/hotel/th/pearl-phuket.html?checkin=2026-12-13&checkout=2026-12-20&group_adults=2&no_rooms=1&selected_currency=USD"
+     },
+     "totalUSD": 3192,
+     "perPersonUSD": 1596,
+     "family": {
+      "flight": {
+       "price": 8104,
+       "departsLocal": "2026-12-12T19:05:00",
+       "arrivesLocal": "2026-12-13T11:30:00",
+       "durationSec": 41100,
+       "stops": 1,
+       "stopCity": "Abu Dhabi",
+       "returnDeparts": "2026-12-20T02:40:00",
+       "returnDuration": 46500,
+       "link": "https://kiwi.com/u/xk45n7cx4j"
+      },
+      "hotel": {
+       "name": "Pearl Hotel Phuket",
+       "score": 8.1,
+       "stars": 4,
+       "reviews": 402,
+       "priceUSD": 1481,
+       "nights": 8,
+       "link": "https://www.booking.com/hotel/th/pearl-phuket.html?checkin=2026-12-12&checkout=2026-12-20&group_adults=4&group_children=2&age=8&age=12&no_rooms=2&selected_currency=USD",
+       "rooms": 2
+      },
+      "totalUSD": 9585,
+      "perPersonUSD": 1598
+     }
+    }
+   ]
+  },
+  {
+   "label": "Sun 20 Dec",
+   "departure": "2026-12-20",
+   "return": "2026-12-27",
+   "destinations": [
+    {
+     "dest": "Vienna",
+     "flag": "🇦🇹",
+     "type": "city",
+     "flight": {
+      "price": 611,
+      "departsLocal": "2026-12-20T08:00:00",
+      "arrivesLocal": "2026-12-20T13:20:00",
+      "durationSec": 22800,
+      "stops": 1,
+      "stopCity": "Larnaca",
+      "returnDeparts": "2026-12-27T20:05:00",
+      "returnDuration": 46500,
+      "link": "https://kiwi.com/u/4s9zkp5qgd"
+     },
+     "hotel": {
+      "name": "The Social Hub Vienna Extended Stay",
+      "score": 8.9,
+      "stars": 4,
+      "reviews": 637,
+      "priceUSD": 749,
+      "nights": 7,
+      "link": "https://www.booking.com/hotel/at/the-social-hub-vienna-extended-stay.html?checkin=2026-12-20&checkout=2026-12-27&group_adults=2&no_rooms=1&selected_currency=USD"
+     },
+     "totalUSD": 1360,
+     "perPersonUSD": 680,
+     "family": {
+      "flight": {
+       "price": 2504,
+       "departsLocal": "2026-12-20T08:00:00",
+       "arrivesLocal": "2026-12-20T13:20:00",
+       "durationSec": 22800,
+       "stops": 1,
+       "stopCity": "Larnaca",
+       "returnDeparts": "2026-12-27T14:45:00",
+       "returnDuration": 12600,
+       "link": "https://kiwi.com/u/hj5cvyt4w2"
+      },
+      "hotel": {
+       "name": "The Social Hub Vienna Extended Stay",
+       "score": 8.9,
+       "stars": 4,
+       "reviews": 637,
+       "priceUSD": 2248,
+       "nights": 7,
+       "link": "https://www.booking.com/hotel/at/the-social-hub-vienna-extended-stay.html?group_adults=4&group_children=2&age=8&age=12&no_rooms=2&checkin=2026-12-20&checkout=2026-12-27&selected_currency=USD",
+       "rooms": 2
+      },
+      "totalUSD": 4752,
+      "perPersonUSD": 792
+     }
+    },
+    {
+     "dest": "Tenerife",
+     "flag": "🇪🇸",
+     "type": "beach",
+     "flight": {
+      "price": 800,
+      "departsLocal": "2026-12-19T19:35:00",
+      "arrivesLocal": "2026-12-20T10:05:00",
+      "durationSec": 59400,
+      "stops": 1,
+      "stopCity": "Rome",
+      "returnDeparts": "2026-12-27T17:40:00",
+      "returnDuration": 51300,
+      "link": "https://kiwi.com/u/ycc5nnncdm"
+     },
+     "hotel": {
+      "name": "Route Active Hotel",
+      "score": 8.4,
+      "stars": 3,
+      "reviews": 1436,
+      "priceUSD": 1039,
+      "nights": 8,
+      "link": "https://www.booking.com/hotel/es/route-active.html?checkin=2026-12-19&checkout=2026-12-27&group_adults=2&no_rooms=1&selected_currency=USD"
+     },
+     "totalUSD": 1839,
+     "perPersonUSD": 920,
+     "family": {
+      "flight": {
+       "price": 2387,
+       "departsLocal": "2026-12-19T19:35:00",
+       "arrivesLocal": "2026-12-20T10:05:00",
+       "durationSec": 59400,
+       "stops": 1,
+       "stopCity": "Rome",
+       "returnDeparts": "2026-12-27T18:35:00",
+       "returnDuration": 48000,
+       "link": "https://kiwi.com/u/bb3xhqhxfu"
+      },
+      "hotel": {
+       "name": "Ona Sueño Azul",
+       "score": 9.0,
+       "stars": 4,
+       "reviews": 923,
+       "priceUSD": 2039,
+       "nights": 8,
+       "link": "https://www.booking.com/hotel/es/ona-sueno-azul.html?group_adults=4&group_children=2&age=8&age=12&no_rooms=2&checkin=2026-12-19&checkout=2026-12-27&selected_currency=USD",
+       "rooms": 2
+      },
+      "totalUSD": 4426,
+      "perPersonUSD": 738
+     }
+    },
+    {
+     "dest": "Prague",
+     "flag": "🇨🇿",
+     "type": "city",
+     "flight": {
+      "price": 839,
+      "departsLocal": "2026-12-20T05:20:00",
+      "arrivesLocal": "2026-12-20T12:10:00",
+      "durationSec": 28200,
+      "stops": 1,
+      "stopCity": "Warsaw",
+      "returnDeparts": "2026-12-27T12:55:00",
+      "returnDuration": 21000,
+      "link": "https://kiwi.com/u/pwpm8uqjzb"
+     },
+     "hotel": {
+      "name": "OREA Hotel Andels Praha",
+      "score": 9.2,
+      "stars": 4,
+      "reviews": 4908,
+      "priceUSD": 1170,
+      "nights": 7,
+      "link": "https://www.booking.com/hotel/cz/andels-vienna-house-prague.html?checkin=2026-12-20&checkout=2026-12-27&group_adults=2&no_rooms=1&selected_currency=USD"
+     },
+     "totalUSD": 2009,
+     "perPersonUSD": 1004,
+     "family": {
+      "flight": {
+       "price": 2677,
+       "departsLocal": "2026-12-20T05:20:00",
+       "arrivesLocal": "2026-12-20T12:10:00",
+       "durationSec": 28200,
+       "stops": 1,
+       "stopCity": "Warsaw",
+       "returnDeparts": "2026-12-27T12:55:00",
+       "returnDuration": 21000,
+       "link": "https://kiwi.com/u/rt4vkhgc5u"
+      },
+      "hotel": {
+       "name": "TurnKey I Wenceslas Square Premium Apartments",
+       "score": 9.1,
+       "stars": 3,
+       "reviews": 623,
+       "priceUSD": 2097,
+       "nights": 7,
+       "link": "https://www.booking.com/hotel/cz/turnkey-i-wenceslas-square-premium-apartments.html?group_adults=4&group_children=2&age=8&age=12&no_rooms=2&checkin=2026-12-20&checkout=2026-12-27&selected_currency=USD",
+       "rooms": 2
+      },
+      "totalUSD": 4774,
+      "perPersonUSD": 796
+     }
+    },
+    {
+     "dest": "Budapest",
+     "flag": "🇭🇺",
+     "type": "city",
+     "flight": {
+      "price": 536,
+      "departsLocal": "2026-12-19T19:30:00",
+      "arrivesLocal": "2026-12-19T22:05:00",
+      "durationSec": 12900,
+      "stops": 0,
+      "stopCity": null,
+      "returnDeparts": "2026-12-27T05:00:00",
+      "returnDuration": 11700,
+      "link": "https://kiwi.com/u/yv3x3fjrq3"
+     },
+     "hotel": {
+      "name": "Millennium By Urban Living",
+      "score": 9.3,
+      "stars": 3,
+      "reviews": 56,
+      "priceUSD": 1535,
+      "nights": 8,
+      "link": "https://www.booking.com/hotel/hu/millennium-living-budapest.html?checkin=2026-12-19&checkout=2026-12-27&group_adults=2&no_rooms=1&selected_currency=USD"
+     },
+     "totalUSD": 2071,
+     "perPersonUSD": 1036,
+     "family": {
+      "flight": {
+       "price": 1611,
+       "departsLocal": "2026-12-19T19:30:00",
+       "arrivesLocal": "2026-12-19T22:05:00",
+       "durationSec": 12900,
+       "stops": 0,
+       "stopCity": null,
+       "returnDeparts": "2026-12-27T05:00:00",
+       "returnDuration": 11700,
+       "link": "https://kiwi.com/u/yxtz5xzfbh"
+      },
+      "hotel": {
+       "name": "Amazing View Designer Home with Sauna and Bathtub 3 min to Opera House",
+       "score": 8.7,
+       "stars": 4,
+       "reviews": 155,
+       "priceUSD": 2373,
+       "nights": 8,
+       "link": "https://www.booking.com/hotel/hu/magazine-worthy-designer-home-heart-of-budapest.html?group_adults=4&group_children=2&age=8&age=12&no_rooms=2&checkin=2026-12-19&checkout=2026-12-27&selected_currency=USD",
+       "rooms": 2
+      },
+      "totalUSD": 3984,
+      "perPersonUSD": 664
+     }
+    },
+    {
+     "dest": "Dubai",
+     "flag": "🇦🇪",
+     "type": "city",
+     "flight": {
+      "price": 1596,
+      "departsLocal": "2026-12-19T22:25:00",
+      "arrivesLocal": "2026-12-20T04:15:00",
+      "durationSec": 13800,
+      "stops": 0,
+      "stopCity": null,
+      "returnDeparts": "2026-12-27T11:40:00",
+      "returnDuration": 15300,
+      "link": "https://kiwi.com/u/r479bhzg4k"
+     },
+     "hotel": {
+      "name": "Hotel Local Dubai, Jumeirah Village Triangle, Autograph Collection",
+      "score": 8.8,
+      "stars": 4,
+      "reviews": 1876,
+      "priceUSD": 672,
+      "nights": 8,
+      "link": "https://www.booking.com/hotel/ae/local-at-jumeirah-village-triangle-by-the-first-collection.html?checkin=2026-12-19&checkout=2026-12-27&group_adults=2&no_rooms=1&selected_currency=USD"
+     },
+     "totalUSD": 2268,
+     "perPersonUSD": 1134,
+     "family": {
+      "flight": {
+       "price": 4788,
+       "departsLocal": "2026-12-19T22:25:00",
+       "arrivesLocal": "2026-12-20T04:15:00",
+       "durationSec": 13800,
+       "stops": 0,
+       "stopCity": null,
+       "returnDeparts": "2026-12-27T09:30:00",
+       "returnDuration": 15300,
+       "link": "https://kiwi.com/u/5rycvg4nmb"
+      },
+      "hotel": {
+       "name": "Hotel Local Dubai, Jumeirah Village Triangle, Autograph Collection",
+       "score": 8.8,
+       "stars": 4,
+       "reviews": 1876,
+       "priceUSD": 1344,
+       "nights": 8,
+       "link": "https://www.booking.com/hotel/ae/local-at-jumeirah-village-triangle-by-the-first-collection.html?group_adults=4&group_children=2&age=8&age=12&no_rooms=2&checkin=2026-12-19&checkout=2026-12-27&selected_currency=USD",
+       "rooms": 2
+      },
+      "totalUSD": 6132,
+      "perPersonUSD": 1022
+     }
+    },
+    {
+     "dest": "Bangkok",
+     "flag": "🇹🇭",
+     "type": "exotic",
+     "flight": {
+      "price": 2088,
+      "departsLocal": "2026-12-20T06:20:00",
+      "arrivesLocal": "2026-12-20T23:40:00",
+      "durationSec": 44400,
+      "stops": 1,
+      "stopCity": "Abu Dhabi",
+      "returnDeparts": "2026-12-27T14:40:00",
+      "returnDuration": 89700,
+      "link": "https://kiwi.com/u/bw68j9vws7"
+     },
+     "hotel": {
+      "name": "SureStay by Best Western Siriraj Bangkok",
+      "score": 8.9,
+      "stars": 3,
+      "reviews": 324,
+      "priceUSD": 333,
+      "nights": 7,
+      "link": "https://www.booking.com/hotel/th/surestay-by-best-western-siriraj-bangkok.html?checkin=2026-12-20&checkout=2026-12-27&group_adults=2&no_rooms=1&selected_currency=USD"
+     },
+     "totalUSD": 2421,
+     "perPersonUSD": 1210,
+     "family": {
+      "flight": {
+       "price": 6969,
+       "departsLocal": "2026-12-20T06:20:00",
+       "arrivesLocal": "2026-12-20T23:40:00",
+       "durationSec": 44400,
+       "stops": 1,
+       "stopCity": "Abu Dhabi",
+       "returnDeparts": "2026-12-27T02:55:00",
+       "returnDuration": 45600,
+       "link": "https://kiwi.com/u/wp59nz7tuc"
+      },
+      "hotel": {
+       "name": "Best Western Sukhumvit 20",
+       "score": 8.1,
+       "stars": 4,
+       "reviews": 958,
+       "priceUSD": 1221,
+       "nights": 7,
+       "link": "https://www.booking.com/hotel/th/best-western-plus-20-sukhumvit.html?group_adults=4&group_children=2&age=8&age=12&no_rooms=2&checkin=2026-12-20&checkout=2026-12-27&selected_currency=USD",
+       "rooms": 2
+      },
+      "totalUSD": 8190,
+      "perPersonUSD": 1365
+     }
+    },
+    {
+     "dest": "Phuket",
+     "flag": "🇹🇭",
+     "type": "beach",
+     "flight": {
+      "price": 2246,
+      "departsLocal": "2026-12-20T07:00:00",
+      "arrivesLocal": "2026-12-20T23:50:00",
+      "durationSec": 42600,
+      "stops": 1,
+      "stopCity": "Abu Dhabi",
+      "returnDeparts": "2026-12-27T09:10:00",
+      "returnDuration": 109500,
+      "link": "https://kiwi.com/u/gwm554zp4m"
+     },
+     "hotel": {
+      "name": "Baan Suwantawe",
+      "score": 8.2,
+      "stars": 3,
+      "reviews": 690,
+      "priceUSD": 372,
+      "nights": 7,
+      "link": "https://www.booking.com/hotel/th/baan-suwantawe.html?checkin=2026-12-20&checkout=2026-12-27&group_adults=2&no_rooms=1&selected_currency=USD"
+     },
+     "totalUSD": 2618,
+     "perPersonUSD": 1309,
+     "family": {
+      "flight": {
+       "price": 6392,
+       "departsLocal": "2026-12-20T07:00:00",
+       "arrivesLocal": "2026-12-20T23:50:00",
+       "durationSec": 42600,
+       "stops": 1,
+       "stopCity": "Abu Dhabi",
+       "returnDeparts": "2026-12-27T02:40:00",
+       "returnDuration": 46500,
+       "link": "https://kiwi.com/u/4wvg76puyc"
+      },
+      "hotel": {
+       "name": "La Moon At Phuket - SHA Extra Plus",
+       "score": 8.2,
+       "stars": 3,
+       "reviews": 909,
+       "priceUSD": 1084,
+       "nights": 7,
+       "link": "https://www.booking.com/hotel/th/phuket-resotel.html?group_adults=4&group_children=2&age=8&age=12&no_rooms=2&checkin=2026-12-20&checkout=2026-12-27&selected_currency=USD",
+       "rooms": 2
+      },
+      "totalUSD": 7476,
+      "perPersonUSD": 1246
+     }
+    },
+    {
+     "dest": "Maldives",
+     "flag": "🇲🇻",
+     "type": "beach",
+     "flight": {
+      "price": 2519,
+      "departsLocal": "2026-12-19T23:50:00",
+      "arrivesLocal": "2026-12-21T09:45:00",
       "durationSec": 111300,
       "stops": 1,
       "stopCity": "Baku",
-      "returnDeparts": "2026-12-20T13:15:00",
-      "returnDuration": 43800,
-      "link": "https://kiwi.com/u/2tw566h"
+      "returnDeparts": "2026-12-27T09:35:00",
+      "returnDuration": 34200,
+      "link": "https://kiwi.com/u/xkq9cbvtgp"
      },
      "hotel": {
-      "name": "Dhoani Maldives Guesthouse",
-      "score": 9.6,
-      "stars": 3,
-      "reviews": 103,
-      "priceUSD": 635,
+      "name": "Season Paradise",
+      "score": 8.9,
+      "stars": 4,
+      "reviews": 361,
+      "priceUSD": 1687,
       "nights": 8,
-      "link": "https://www.booking.com/hotel/mv/dhoani-maldives-guesthouse.html?checkin=2026-12-12&checkout=2026-12-20&group_adults=2&no_rooms=1&selected_currency=USD"
+      "link": "https://www.booking.com/hotel/mv/season-paradise.html?checkin=2026-12-19&checkout=2026-12-27&group_adults=2&no_rooms=1&selected_currency=USD"
      },
-     "totalUSD": 2950,
-     "perPersonUSD": 1475,
+     "totalUSD": 4206,
+     "perPersonUSD": 2103,
      "family": {
       "flight": {
-       "price": 7881,
-       "departsLocal": "2026-12-13T08:00:00",
-       "arrivesLocal": "2026-12-14T05:05:00",
-       "durationSec": 65100,
-       "stops": 2,
-       "stopCity": "Athens",
-       "returnDeparts": "2026-12-20T21:45:00",
-       "returnDuration": 61800,
-       "link": "https://kiwi.com/u/bvkk4dm"
+       "price": 8920,
+       "departsLocal": "2026-12-19T19:20:00",
+       "arrivesLocal": "2026-12-20T13:45:00",
+       "durationSec": 55500,
+       "stops": 1,
+       "stopCity": "Abu Dhabi",
+       "returnDeparts": "2026-12-27T09:35:00",
+       "returnDuration": 34200,
+       "link": "https://kiwi.com/u/w9zq9mv8rg"
       },
       "hotel": {
-       "name": "Sky Beach Maldives - Dhiffushi",
-       "score": 9.0,
+       "name": "Season Paradise",
+       "score": 8.9,
        "stars": 4,
-       "reviews": 455,
-       "priceUSD": 2049,
-       "nights": 7,
-       "link": "https://www.booking.com/hotel/mv/sky-beach-dhiffushi.html?checkin=2026-12-13&checkout=2026-12-20&group_adults=4&group_children=2&age=8&age=12&no_rooms=2&selected_currency=USD",
+       "reviews": 361,
+       "priceUSD": 3943,
+       "nights": 8,
+       "link": "https://www.booking.com/hotel/mv/season-paradise.html?group_adults=4&group_children=2&age=8&age=12&no_rooms=2&checkin=2026-12-19&checkout=2026-12-27&selected_currency=USD",
        "rooms": 2
       },
-      "totalUSD": 9930,
-      "perPersonUSD": 1655
+      "totalUSD": 12863,
+      "perPersonUSD": 2144
+     }
+    }
+   ]
+  },
+  {
+   "label": "Sun 27 Dec",
+   "departure": "2026-12-27",
+   "return": "2027-01-03",
+   "destinations": [
+    {
+     "dest": "Vienna",
+     "flag": "🇦🇹",
+     "type": "city",
+     "flight": {
+      "price": 720,
+      "departsLocal": "2026-12-27T08:00:00",
+      "arrivesLocal": "2026-12-27T13:20:00",
+      "durationSec": 22800,
+      "stops": 1,
+      "stopCity": "Larnaca",
+      "returnDeparts": "2027-01-03T05:55:00",
+      "returnDuration": 53700,
+      "link": "https://kiwi.com/u/qpcntzcdh7"
+     },
+     "hotel": {
+      "name": "The Social Hub Vienna Extended Stay",
+      "score": 8.9,
+      "stars": 4,
+      "reviews": 637,
+      "priceUSD": 1377,
+      "nights": 7,
+      "link": "https://www.booking.com/hotel/at/the-social-hub-vienna-extended-stay.html?checkin=2026-12-27&checkout=2027-01-03&group_adults=2&no_rooms=1&selected_currency=USD"
+     },
+     "totalUSD": 2097,
+     "perPersonUSD": 1048,
+     "family": {
+      "flight": {
+       "price": 2755,
+       "departsLocal": "2026-12-27T05:55:00",
+       "arrivesLocal": "2026-12-27T08:40:00",
+       "durationSec": 13500,
+       "stops": 0,
+       "stopCity": null,
+       "returnDeparts": "2027-01-03T17:30:00",
+       "returnDuration": 21900,
+       "link": "https://kiwi.com/u/pj4qvm2ck3"
+      },
+      "hotel": {
+       "name": "Steiner Residences Vienna Augarten",
+       "score": 8.5,
+       "stars": 4,
+       "reviews": 716,
+       "priceUSD": 3679,
+       "nights": 7,
+       "link": "https://www.booking.com/hotel/at/steiner-residences-vienna.html?checkin=2026-12-27&checkout=2027-01-03&group_adults=4&group_children=2&age=8&age=12&no_rooms=2&selected_currency=USD",
+       "rooms": 2
+      },
+      "totalUSD": 6434,
+      "perPersonUSD": 1072
+     }
+    },
+    {
+     "dest": "Budapest",
+     "flag": "🇭🇺",
+     "type": "city",
+     "flight": {
+      "price": 574,
+      "departsLocal": "2026-12-26T19:30:00",
+      "arrivesLocal": "2026-12-26T22:05:00",
+      "durationSec": 12900,
+      "stops": 0,
+      "stopCity": null,
+      "returnDeparts": "2027-01-03T05:00:00",
+      "returnDuration": 11700,
+      "link": "https://kiwi.com/u/6c9vckgqtw"
+     },
+     "hotel": {
+      "name": "Akeah Verdi Budapest",
+      "score": 8.2,
+      "stars": 4,
+      "reviews": 6856,
+      "priceUSD": 1621,
+      "nights": 8,
+      "link": "https://www.booking.com/hotel/hu/di-verdi-grand.html?checkin=2026-12-26&checkout=2027-01-03&group_adults=2&no_rooms=1&selected_currency=USD"
+     },
+     "totalUSD": 2195,
+     "perPersonUSD": 1098,
+     "family": {
+      "flight": {
+       "price": 1764,
+       "departsLocal": "2026-12-26T19:30:00",
+       "arrivesLocal": "2026-12-26T22:05:00",
+       "durationSec": 12900,
+       "stops": 0,
+       "stopCity": null,
+       "returnDeparts": "2027-01-03T05:00:00",
+       "returnDuration": 11700,
+       "link": "https://kiwi.com/u/wn2wfy6rz3"
+      },
+      "hotel": {
+       "name": "BUDACASTLE PANORAMIC LUXURIOUS FAMILY APT, FREE PARKING included",
+       "score": 9.2,
+       "stars": 4,
+       "reviews": 66,
+       "priceUSD": 4055,
+       "nights": 8,
+       "link": "https://www.booking.com/hotel/hu/panoramic-apt-near-chain-bridge.html?checkin=2026-12-26&checkout=2027-01-03&group_adults=4&group_children=2&age=8&age=12&no_rooms=2&selected_currency=USD",
+       "rooms": 2
+      },
+      "totalUSD": 5819,
+      "perPersonUSD": 970
+     }
+    },
+    {
+     "dest": "Prague",
+     "flag": "🇨🇿",
+     "type": "city",
+     "flight": {
+      "price": 719,
+      "departsLocal": "2026-12-27T06:00:00",
+      "arrivesLocal": "2026-12-27T21:45:00",
+      "durationSec": 60300,
+      "stops": 1,
+      "stopCity": "Tirana",
+      "returnDeparts": "2027-01-03T10:55:00",
+      "returnDuration": 35700,
+      "link": "https://kiwi.com/u/yunpbkmu65"
+     },
+     "hotel": {
+      "name": "OREA Hotel Andels Praha",
+      "score": 9.2,
+      "stars": 4,
+      "reviews": 4908,
+      "priceUSD": 1950,
+      "nights": 7,
+      "link": "https://www.booking.com/hotel/cz/andels-vienna-house-prague.html?checkin=2026-12-27&checkout=2027-01-03&group_adults=2&no_rooms=1&selected_currency=USD"
+     },
+     "totalUSD": 2669,
+     "perPersonUSD": 1334,
+     "family": {
+      "flight": {
+       "price": 2256,
+       "departsLocal": "2026-12-26T19:30:00",
+       "arrivesLocal": "2026-12-27T07:00:00",
+       "durationSec": 45000,
+       "stops": 1,
+       "stopCity": "Budapest",
+       "returnDeparts": "2027-01-03T10:55:00",
+       "returnDuration": 35700,
+       "link": "https://kiwi.com/u/w8tvjyrjct"
+      },
+      "hotel": {
+       "name": "Prague City Residence",
+       "score": 8.5,
+       "stars": 3,
+       "reviews": 4373,
+       "priceUSD": 4696,
+       "nights": 8,
+       "link": "https://www.booking.com/hotel/cz/residence-invalidovna.html?checkin=2026-12-26&checkout=2027-01-03&group_adults=4&group_children=2&age=8&age=12&no_rooms=2&selected_currency=USD",
+       "rooms": 2
+      },
+      "totalUSD": 6952,
+      "perPersonUSD": 1159
+     }
+    },
+    {
+     "dest": "Dubai",
+     "flag": "🇦🇪",
+     "type": "city",
+     "flight": {
+      "price": 1634,
+      "departsLocal": "2026-12-27T06:00:00",
+      "arrivesLocal": "2026-12-28T04:05:00",
+      "durationSec": 72300,
+      "stops": 3,
+      "stopCity": "Tirana",
+      "returnDeparts": "2027-01-03T20:45:00",
+      "returnDuration": 13200,
+      "link": "https://kiwi.com/u/4q29bcpf9t"
+     },
+     "hotel": {
+      "name": "Holiday Inn Dubai Jumeirah Village Circle by IHG",
+      "score": 8.4,
+      "stars": 3,
+      "reviews": 3247,
+      "priceUSD": 1179,
+      "nights": 7,
+      "link": "https://www.booking.com/hotel/ae/holiday-inn-dubai-village-circle-by-ihg.html?checkin=2026-12-27&checkout=2027-01-03&group_adults=2&no_rooms=1&selected_currency=USD"
+     },
+     "totalUSD": 2813,
+     "perPersonUSD": 1406,
+     "family": {
+      "flight": {
+       "price": 5333,
+       "departsLocal": "2026-12-26T22:25:00",
+       "arrivesLocal": "2026-12-27T04:15:00",
+       "durationSec": 13800,
+       "stops": 0,
+       "stopCity": null,
+       "returnDeparts": "2027-01-03T19:50:00",
+       "returnDuration": 15300,
+       "link": "https://kiwi.com/u/r4b5mtxp22"
+      },
+      "hotel": {
+       "name": "Holiday Inn Dubai Jumeirah Village Circle by IHG",
+       "score": 8.4,
+       "stars": 3,
+       "reviews": 3247,
+       "priceUSD": 2859,
+       "nights": 8,
+       "link": "https://www.booking.com/hotel/ae/holiday-inn-dubai-village-circle-by-ihg.html?checkin=2026-12-26&checkout=2027-01-03&group_adults=4&group_children=2&age=8&age=12&no_rooms=2&selected_currency=USD",
+       "rooms": 2
+      },
+      "totalUSD": 8192,
+      "perPersonUSD": 1365
+     }
+    },
+    {
+     "dest": "Tenerife",
+     "flag": "🇪🇸",
+     "type": "beach",
+     "flight": {
+      "price": 1480,
+      "departsLocal": "2026-12-26T21:25:00",
+      "arrivesLocal": "2026-12-27T11:15:00",
+      "durationSec": 57000,
+      "stops": 1,
+      "stopCity": "London",
+      "returnDeparts": "2027-01-03T17:55:00",
+      "returnDuration": 50400,
+      "link": "https://kiwi.com/u/sqqzxp4cht"
+     },
+     "hotel": {
+      "name": "Suncanarias Hotel Adeje Plaza",
+      "score": 8.3,
+      "stars": 1,
+      "reviews": 212,
+      "priceUSD": 1371,
+      "nights": 8,
+      "link": "https://www.booking.com/hotel/es/adeje-plaza.html?checkin=2026-12-26&checkout=2027-01-03&group_adults=2&no_rooms=1&selected_currency=USD"
+     },
+     "totalUSD": 2851,
+     "perPersonUSD": 1426,
+     "family": {
+      "flight": {
+       "price": 5680,
+       "departsLocal": "2026-12-26T21:25:00",
+       "arrivesLocal": "2026-12-27T11:15:00",
+       "durationSec": 57000,
+       "stops": 1,
+       "stopCity": "London",
+       "returnDeparts": "2027-01-03T07:50:00",
+       "returnDuration": 36600,
+       "link": "https://kiwi.com/u/468msh5tqw"
+      },
+      "hotel": {
+       "name": "Marinell Collection Palm-Mar",
+       "score": 8.7,
+       "stars": 4,
+       "reviews": 5436,
+       "priceUSD": 3412,
+       "nights": 8,
+       "link": "https://www.booking.com/hotel/es/palm-mar-apartments.html?checkin=2026-12-26&checkout=2027-01-03&group_adults=4&group_children=2&age=8&age=12&no_rooms=2&selected_currency=USD",
+       "rooms": 2
+      },
+      "totalUSD": 9092,
+      "perPersonUSD": 1515
+     }
+    },
+    {
+     "dest": "Bangkok",
+     "flag": "🇹🇭",
+     "type": "exotic",
+     "flight": {
+      "price": 2512,
+      "departsLocal": "2026-12-27T06:20:00",
+      "arrivesLocal": "2026-12-27T23:40:00",
+      "durationSec": 44400,
+      "stops": 1,
+      "stopCity": "Abu Dhabi",
+      "returnDeparts": "2027-01-03T19:55:00",
+      "returnDuration": 70800,
+      "link": "https://kiwi.com/u/jhd5u6xtkm"
+     },
+     "hotel": {
+      "name": "SureStay by Best Western Siriraj Bangkok",
+      "score": 8.9,
+      "stars": 3,
+      "reviews": 324,
+      "priceUSD": 666,
+      "nights": 7,
+      "link": "https://www.booking.com/hotel/th/surestay-by-best-western-siriraj-bangkok.html?checkin=2026-12-27&checkout=2027-01-03&group_adults=2&no_rooms=1&selected_currency=USD"
+     },
+     "totalUSD": 3178,
+     "perPersonUSD": 1589,
+     "family": {
+      "flight": {
+       "price": 7743,
+       "departsLocal": "2026-12-27T06:20:00",
+       "arrivesLocal": "2026-12-27T23:40:00",
+       "durationSec": 44400,
+       "stops": 1,
+       "stopCity": "Abu Dhabi",
+       "returnDeparts": "2027-01-03T02:55:00",
+       "returnDuration": 45600,
+       "link": "https://kiwi.com/u/mc7mdqqqcd"
+      },
+      "hotel": {
+       "name": "Best Western Ratchada Hotel",
+       "score": 8.4,
+       "stars": 4,
+       "reviews": 617,
+       "priceUSD": 1503,
+       "nights": 7,
+       "link": "https://www.booking.com/hotel/th/best-western-ratchada.html?checkin=2026-12-27&checkout=2027-01-03&group_adults=4&group_children=2&age=8&age=12&no_rooms=2&selected_currency=USD",
+       "rooms": 2
+      },
+      "totalUSD": 9246,
+      "perPersonUSD": 1541
+     }
+    },
+    {
+     "dest": "Phuket",
+     "flag": "🇹🇭",
+     "type": "beach",
+     "flight": {
+      "price": 2687,
+      "departsLocal": "2026-12-27T06:20:00",
+      "arrivesLocal": "2026-12-27T23:50:00",
+      "durationSec": 45000,
+      "stops": 1,
+      "stopCity": "Abu Dhabi",
+      "returnDeparts": "2027-01-03T02:40:00",
+      "returnDuration": 45600,
+      "link": "https://kiwi.com/u/8d2dh247j4"
+     },
+     "hotel": {
+      "name": "Baan Suwantawe",
+      "score": 8.2,
+      "stars": 3,
+      "reviews": 690,
+      "priceUSD": 588,
+      "nights": 7,
+      "link": "https://www.booking.com/hotel/th/baan-suwantawe.html?checkin=2026-12-27&checkout=2027-01-03&group_adults=2&no_rooms=1&selected_currency=USD"
+     },
+     "totalUSD": 3275,
+     "perPersonUSD": 1638,
+     "family": {
+      "flight": {
+       "price": 7607,
+       "departsLocal": "2026-12-27T06:20:00",
+       "arrivesLocal": "2026-12-27T23:50:00",
+       "durationSec": 45000,
+       "stops": 1,
+       "stopCity": "Abu Dhabi",
+       "returnDeparts": "2027-01-03T02:40:00",
+       "returnDuration": 45600,
+       "link": "https://kiwi.com/u/5m52u5372y"
+      },
+      "hotel": {
+       "name": "Pearl Hotel Phuket",
+       "score": 8.1,
+       "stars": 4,
+       "reviews": 402,
+       "priceUSD": 1637,
+       "nights": 7,
+       "link": "https://www.booking.com/hotel/th/pearl-phuket.html?checkin=2026-12-27&checkout=2027-01-03&group_adults=4&group_children=2&age=8&age=12&no_rooms=2&selected_currency=USD",
+       "rooms": 2
+      },
+      "totalUSD": 9244,
+      "perPersonUSD": 1541
+     }
+    },
+    {
+     "dest": "Maldives",
+     "flag": "🇲🇻",
+     "type": "beach",
+     "flight": {
+      "price": 3273,
+      "departsLocal": "2026-12-26T19:20:00",
+      "arrivesLocal": "2026-12-27T16:05:00",
+      "durationSec": 63900,
+      "stops": 2,
+      "stopCity": "Abu Dhabi",
+      "returnDeparts": "2027-01-03T13:15:00",
+      "returnDuration": 43800,
+      "link": "https://kiwi.com/u/dgvxxb7rju"
+     },
+     "hotel": {
+      "name": "Tranquil Nest Vaavu",
+      "score": 9.1,
+      "stars": 3,
+      "reviews": 140,
+      "priceUSD": 1575,
+      "nights": 8,
+      "link": "https://www.booking.com/hotel/mv/tranquil-nest-vaavu.html?checkin=2026-12-26&checkout=2027-01-03&group_adults=2&no_rooms=1&selected_currency=USD"
+     },
+     "totalUSD": 4848,
+     "perPersonUSD": 2424,
+     "family": {
+      "flight": {
+       "price": 10103,
+       "departsLocal": "2026-12-26T22:25:00",
+       "arrivesLocal": "2026-12-27T15:25:00",
+       "durationSec": 50400,
+       "stops": 1,
+       "stopCity": "Dubai",
+       "returnDeparts": "2027-01-03T13:15:00",
+       "returnDuration": 40200,
+       "link": "https://kiwi.com/u/ymxpt73b9k"
+      },
+      "hotel": {
+       "name": "Kiha Beach",
+       "score": 9.3,
+       "stars": 4,
+       "reviews": 214,
+       "priceUSD": 6367,
+       "nights": 8,
+       "link": "https://www.booking.com/hotel/mv/kiha-beach.html?checkin=2026-12-26&checkout=2027-01-03&group_adults=4&group_children=2&age=8&age=12&no_rooms=2&selected_currency=USD",
+       "rooms": 2
+      },
+      "totalUSD": 16470,
+      "perPersonUSD": 2745
      }
     }
    ]
